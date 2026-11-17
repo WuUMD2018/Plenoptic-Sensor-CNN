@@ -1,0 +1,720 @@
+{
+  "checkpoint_sha256": "86f7b5647544655dbabbea326db07635dcf94a85b7b02c1374f80c940453dd48",
+  "dataset_manifest_sha256": "f38d3facb797c682a1e35ee6207f616c3c3093f5fcd0615bb744ee9d63d92743",
+  "environment": {
+    "python": "3.13.2",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.5.5",
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 5090",
+    "torch_threads": 4,
+    "cuda": "13.0",
+    "float32_matmul_precision": "high"
+  },
+  "architecture": {
+    "architecture": "residual",
+    "conditioning": true,
+    "coeff_scales": [
+      0.18778739869594574,
+      0.1827460378408432,
+      0.20388083159923553,
+      0.16332240402698517,
+      0.1680624932050705,
+      0.15513846278190613,
+      0.1575108766555786,
+      0.15304110944271088,
+      0.1516111195087433,
+      0.19694961607456207,
+      0.1489570140838623,
+      0.1454153209924698,
+      0.14291395246982574,
+      0.14013396203517914,
+      0.142588809132576,
+      0.14339561760425568,
+      0.1414860188961029,
+      0.1405753493309021,
+      0.13326627016067505,
+      0.13225357234477997
+    ],
+    "image_size": 128,
+    "image_channels": 2
+  },
+  "complexity": {
+    "parameters": 1354699,
+    "macs": 104151616,
+    "flops": 208303232,
+    "input_shape": [
+      1,
+      2,
+      128,
+      128
+    ],
+    "layers": [
+      {
+        "layer": "Linear",
+        "macs": 512
+      },
+      {
+        "layer": "Linear",
+        "macs": 4096
+      },
+      {
+        "layer": "Conv2d",
+        "macs": 1769472
+      },
+      {
+        "layer": "Conv2d",
+        "macs": 21233664
+      },
+      {
+        "layer": "Linear",
+        "macs": 3072
+      },
+      {
+        "layer": "Conv2d",
+        "macs": 10616832
+      },
+      {
+        "layer": "Conv2d",
+        "macs": 21233664
+      },
+      {
+        "layer": "Linear",
+        "macs": 6144
+      },
+      {
+        "layer": "Conv2d",
+        "macs": 10616832
+      },
+      {
+        "layer": "Conv2d",
+        "macs": 21233664
+      },
+      {
+        "layer": "Linear",
+        "macs": 12288
+      },
+      {
+        "layer": "Conv2d",
+        "macs": 7077888
+      },
+      {
+        "layer": "Conv2d",
+        "macs": 9437184
+      },
+      {
+        "layer": "Linear",
+        "macs": 16384
+      },
+      {
+        "layer": "Linear",
+        "macs": 811008
+      },
+      {
+        "layer": "Linear",
+        "macs": 73728
+      },
+      {
+        "layer": "Linear",
+        "macs": 3840
+      },
+      {
+        "layer": "Linear",
+        "macs": 1344
+      }
+    ],
+    "convention": "2 real FLOPs per Conv2d/Linear MAC; executed layers only",
+    "excluded": "bias, normalization, activations, FiLM elementwise, pooling, preprocessing, phase synthesis"
+  },
+  "splits": {
+    "test": {
+      "samples": 10000,
+      "charge_accuracy": 1.0,
+      "mean_circular_rmse_rad": 0.05289005658643618,
+      "median_circular_rmse_rad": 0.03504454605704563,
+      "p95_circular_rmse_rad": 0.16022379941633624,
+      "mean_circular_score_percent": 98.31645721077172,
+      "mean_coefficient_rmse_rad": 0.011831700205378002,
+      "charge_expected_calibration_error_10bins": 1.0830771923098226e-05,
+      "charge_confusion_matrix": [
+        [
+          1429,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1429,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1429,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1429,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1428,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1428,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1428
+        ]
+      ],
+      "phase_metric": "Circular residual on the full unvignetted 80x80 pupil, after one global phase-offset alignment; includes charge mistakes.",
+      "by_charge": {
+        "0": {
+          "count": 1429,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.0839802500352338
+        },
+        "1": {
+          "count": 1429,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.06885254090243537
+        },
+        "2": {
+          "count": 1429,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.05071729166419999
+        },
+        "3": {
+          "count": 1429,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.04480213300329034
+        },
+        "4": {
+          "count": 1428,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.03990417580011999
+        },
+        "5": {
+          "count": 1428,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.03950193800206394
+        },
+        "6": {
+          "count": 1428,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.04244630199934885
+        }
+      },
+      "by_hardware": {
+        "0": {
+          "count": 2500,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.04074463764689465
+        },
+        "1": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.05965824741085664
+        },
+        "2": {
+          "count": 241,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.05489432574741425
+        },
+        "3": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.05450445563535979
+        },
+        "4": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.05271342559816293
+        },
+        "5": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.04888893468948296
+        },
+        "6": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.06621293836765957
+        },
+        "7": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.04748219926969374
+        },
+        "8": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.06353798540020679
+        },
+        "9": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.04868628949429292
+        },
+        "10": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.06397030641918912
+        },
+        "11": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.08287688638847047
+        },
+        "12": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.050305408324763844
+        },
+        "13": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.06082546086708251
+        },
+        "14": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.055379862529056904
+        },
+        "15": {
+          "count": 241,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.056795450097540716
+        },
+        "16": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.06031292263539904
+        },
+        "17": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.0466685334333003
+        },
+        "18": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.04583993775370872
+        },
+        "19": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.07065835321676725
+        },
+        "20": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.06729022637787196
+        },
+        "21": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.04887319800335043
+        },
+        "22": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.04660749049680655
+        },
+        "23": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.07195793635097852
+        },
+        "24": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.05714245417429255
+        },
+        "25": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.046032366757962705
+        },
+        "26": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.06055288423487031
+        },
+        "27": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.05126496682126387
+        },
+        "28": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.07317802547113748
+        },
+        "29": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.059641662762169985
+        },
+        "30": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.04508424073652455
+        },
+        "31": {
+          "count": 242,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.04724800272845393
+        }
+      },
+      "case_rows_file": "evaluation_test_rows.csv.gz"
+    },
+    "ood_interpolation": {
+      "samples": 2000,
+      "charge_accuracy": 0.9045,
+      "mean_circular_rmse_rad": 0.285641975719029,
+      "median_circular_rmse_rad": 0.10221532095181414,
+      "p95_circular_rmse_rad": 1.7683003498482415,
+      "mean_circular_score_percent": 90.90773352195627,
+      "mean_coefficient_rmse_rad": 0.0672705147608649,
+      "charge_expected_calibration_error_10bins": 0.08367940831184381,
+      "charge_confusion_matrix": [
+        [
+          285,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          15,
+          271,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          33,
+          253,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          28,
+          257,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          18,
+          26,
+          242,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          30,
+          4,
+          250,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          9,
+          25,
+          0,
+          251
+        ]
+      ],
+      "phase_metric": "Circular residual on the full unvignetted 80x80 pupil, after one global phase-offset alignment; includes charge mistakes.",
+      "by_charge": {
+        "0": {
+          "count": 286,
+          "accuracy": 0.9965034965034965,
+          "mean_circular_rmse_rad": 0.19199985843205
+        },
+        "1": {
+          "count": 286,
+          "accuracy": 0.9475524475524476,
+          "mean_circular_rmse_rad": 0.2686162741034188
+        },
+        "2": {
+          "count": 286,
+          "accuracy": 0.8846153846153846,
+          "mean_circular_rmse_rad": 0.31349732639635974
+        },
+        "3": {
+          "count": 286,
+          "accuracy": 0.8986013986013986,
+          "mean_circular_rmse_rad": 0.26808029630588687
+        },
+        "4": {
+          "count": 286,
+          "accuracy": 0.8461538461538461,
+          "mean_circular_rmse_rad": 0.35092713925724556
+        },
+        "5": {
+          "count": 285,
+          "accuracy": 0.8771929824561403,
+          "mean_circular_rmse_rad": 0.2992685468209056
+        },
+        "6": {
+          "count": 285,
+          "accuracy": 0.8807017543859649,
+          "mean_circular_rmse_rad": 0.30722750795979337
+        }
+      },
+      "by_hardware": {
+        "100": {
+          "count": 250,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.07377752581864962
+        },
+        "101": {
+          "count": 250,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.1260931780296814
+        },
+        "102": {
+          "count": 250,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.10009033581122102
+        },
+        "103": {
+          "count": 250,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.18167400017203209
+        },
+        "104": {
+          "count": 250,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.0872040805247478
+        },
+        "105": {
+          "count": 250,
+          "accuracy": 0.236,
+          "mean_circular_rmse_rad": 1.5248505632287852
+        },
+        "106": {
+          "count": 250,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.10382540551450904
+        },
+        "107": {
+          "count": 250,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.0876207166526058
+        }
+      },
+      "case_rows_file": "evaluation_ood_interpolation_rows.csv.gz"
+    },
+    "ood_extrapolation": {
+      "samples": 2000,
+      "charge_accuracy": 0.8555,
+      "mean_circular_rmse_rad": 0.5041313744685452,
+      "median_circular_rmse_rad": 0.21337310725267386,
+      "p95_circular_rmse_rad": 1.7495245374232358,
+      "mean_circular_score_percent": 83.95299995712394,
+      "mean_coefficient_rmse_rad": 0.09388466866966337,
+      "charge_expected_calibration_error_10bins": 0.12917299011349678,
+      "charge_confusion_matrix": [
+        [
+          284,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          36,
+          250,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          34,
+          2,
+          250,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          35,
+          0,
+          250,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          38,
+          0,
+          0,
+          247,
+          0,
+          0
+        ],
+        [
+          3,
+          31,
+          0,
+          0,
+          25,
+          226,
+          0
+        ],
+        [
+          9,
+          23,
+          1,
+          0,
+          10,
+          38,
+          204
+        ]
+      ],
+      "phase_metric": "Circular residual on the full unvignetted 80x80 pupil, after one global phase-offset alignment; includes charge mistakes.",
+      "by_charge": {
+        "0": {
+          "count": 286,
+          "accuracy": 0.993006993006993,
+          "mean_circular_rmse_rad": 0.37129023755485063
+        },
+        "1": {
+          "count": 286,
+          "accuracy": 0.8741258741258742,
+          "mean_circular_rmse_rad": 0.41694819239563896
+        },
+        "2": {
+          "count": 286,
+          "accuracy": 0.8741258741258742,
+          "mean_circular_rmse_rad": 0.4621496965291365
+        },
+        "3": {
+          "count": 286,
+          "accuracy": 0.8741258741258742,
+          "mean_circular_rmse_rad": 0.47184861341835577
+        },
+        "4": {
+          "count": 286,
+          "accuracy": 0.8636363636363636,
+          "mean_circular_rmse_rad": 0.5368706579302223
+        },
+        "5": {
+          "count": 285,
+          "accuracy": 0.7929824561403509,
+          "mean_circular_rmse_rad": 0.5779026779243797
+        },
+        "6": {
+          "count": 285,
+          "accuracy": 0.7157894736842105,
+          "mean_circular_rmse_rad": 0.6928272629816689
+        }
+      },
+      "by_hardware": {
+        "200": {
+          "count": 250,
+          "accuracy": 0.972,
+          "mean_circular_rmse_rad": 0.2169507429451516
+        },
+        "201": {
+          "count": 250,
+          "accuracy": 0.996,
+          "mean_circular_rmse_rad": 0.3004818112595146
+        },
+        "202": {
+          "count": 250,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.13017431502337756
+        },
+        "203": {
+          "count": 250,
+          "accuracy": 0.736,
+          "mean_circular_rmse_rad": 0.8998601290156661
+        },
+        "204": {
+          "count": 250,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.11414052990207131
+        },
+        "205": {
+          "count": 250,
+          "accuracy": 0.144,
+          "mean_circular_rmse_rad": 1.6286786326678033
+        },
+        "206": {
+          "count": 250,
+          "accuracy": 1.0,
+          "mean_circular_rmse_rad": 0.09679134311243454
+        },
+        "207": {
+          "count": 250,
+          "accuracy": 0.996,
+          "mean_circular_rmse_rad": 0.6459734918223419
+        }
+      },
+      "case_rows_file": "evaluation_ood_extrapolation_rows.csv.gz"
+    }
+  }
+}

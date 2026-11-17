@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-11-17T02:16:22.317195+00:00",
+  "complete": true,
+  "pending": [],
+  "sources": {
+    "dataset_manifest": {
+      "path": "dataset\\manifest.json",
+      "sha256": "f38d3facb797c682a1e35ee6207f616c3c3093f5fcd0615bb744ee9d63d92743"
+    },
+    "evaluation": {
+      "path": "runs\\evaluation\\evaluation.json",
+      "sha256": "bc998db6d2fe1925ed9aecec409beefe42c02daf317814aa735d6ae23e70b60e"
+    },
+    "final_training": {
+      "path": "runs\\final\\training_summary.json",
+      "sha256": "2b783fc267cdc60be02fbfd8a6426fa2bd9f4273870b374e1a43bee101df0349"
+    },
+    "architecture_search": {
+      "path": "runs\\search\\search.json",
+      "sha256": "6da6ca4104dd0be40ff92a0cf35f3407df1e7192e5bb39412e3b0ab8ca134e9c"
+    },
+    "ablation_evaluation": {
+      "path": "runs\\ablation_evaluation\\evaluation.json",
+      "sha256": "b79015abb551b03d50c9ee8fe6f1872f4b36e84be5aee28f9c4b7a50b0885920"
+    },
+    "ablation_training": {
+      "path": "runs\\ablation\\training_summary.json",
+      "sha256": "165ec99fb2558cdfa2fe9bb3a04cce350692b87ddcc8d99e3d447b4b2e1e7c16"
+    },
+    "robustness": {
+      "path": "runs\\robustness\\robustness.json",
+      "sha256": "32998324322d8f0a7e521f164afd034e2c340f7100125510a2f568a046678e16"
+    },
+    "matched_benchmark": {
+      "path": "runs\\benchmark\\benchmark.json",
+      "sha256": "ffecf1394a26668bdd896be21426e06a4cde66c98e6031add8fce0538219f5fb"
+    },
+    "final_history": {
+      "path": "runs\\final\\history.json",
+      "sha256": "64fe71f73f64d3de7a99c3683012b6ae934f067ea1eaa29a7f9bd2df4e371380"
+    },
+    "ablation_history": {
+      "path": "runs\\ablation\\history.json",
+      "sha256": "3d7f0571fd4693d7aeddd324f35e7d9dfdf71cfdb8ffe29cff9d01aed613b319"
+    },
+    "search_tiny_history": {
+      "path": "runs\\search\\tiny\\history.json",
+      "sha256": "e2abca339a2e7f95969035b7ef2add57c5b865f372196424294819bc26ddfb47"
+    },
+    "search_compact_history": {
+      "path": "runs\\search\\compact\\history.json",
+      "sha256": "a424be32d8475e4a2446772345eb208373f7e41f6747a98249553c927ae35cf2"
+    },
+    "search_residual_history": {
+      "path": "runs\\search\\residual\\history.json",
+      "sha256": "651c25d521e52573fbda93df5e4b714c963b4cd774c4dc8c259ba7d4d7eecada"
+    }
+  },
+  "report_environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "cpu_model": "Intel(R) Core(TM) Ultra 9 285K",
+    "cpu_source": "report host Windows registry or platform.processor"
+  },
+  "plots": [
+    "learning_curves.png",
+    "hardware_generalization.png",
+    "charge_confusion.png",
+    "hardware_ablation.png",
+    "robustness.png",
+    "matched_benchmark.png",
+    "phase_example_test.png",
+    "phase_example_ood_interpolation.png"
+  ],
+  "dataset_manifest_sha256": "f38d3facb797c682a1e35ee6207f616c3c3093f5fcd0615bb744ee9d63d92743",
+  "checkpoint_sha256": "86f7b5647544655dbabbea326db07635dcf94a85b7b02c1374f80c940453dd48"
+}

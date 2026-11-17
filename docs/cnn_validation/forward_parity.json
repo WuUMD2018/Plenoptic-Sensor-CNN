@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "measurement_date": "2026-11-16",
+  "provenance": "Recorded during the actual CPU/CUDA forward-model check before pilot generation; exact numeric output was inspected in the task's execution log. This file preserves those measurements rather than claiming a new GPU rerun.",
+  "scope": "Four default-geometry cases, coefficients from the first four rows of default_rng(20261117).normal(0,0.15,(100,20)).astype(float32), charges 0,1,2,3; raw normalized native-size camera intensities compared before CNN preprocessing or float16 storage.",
+  "reference": "NumPy/SciPy OpticalModel.forward, float64, pupil_resolution=80, camera_min=192",
+  "parameters": {
+    "objective_diameter_mm": 10.0,
+    "objective_focal_mm": 400.0,
+    "mla_pitch_um": 150.0,
+    "mla_focal_mm": 5.0,
+    "beam_diameter_mm": 8.0,
+    "phase_ptp_rad": 6.0,
+    "pixel_um": 5.0,
+    "wavelength_nm": 633.0,
+    "bandwidth_nm": 0.1,
+    "vortex_charge": 0
+  },
+  "seed": 20261117,
+  "cases": 4,
+  "charges": [0, 1, 2, 3],
+  "coefficient_distribution": "independent zero-mean normal, sigma=0.15 rad; no peak-to-peak renormalization",
+  "environment": {
+    "python": "3.13.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "torch": "2.14.1+cu130",
+    "cuda_device": "NVIDIA GeForce RTX 5090",
+    "float32_matmul_precision": "highest"
+  },
+  "source_sha256": {
+    "optics.py": "7ed0a328add8b638a5a11a57e897f0210472245df5075d371fea9ab7377af463",
+    "forward.py": "67bae9ee9640a727a2f1eefa9b08b95ff2f33b9aa3c709cae11f6ffa76ac9224"
+  },
+  "metric": "norm(torch_camera - numpy_reference) / norm(numpy_reference), aggregated over four cases; maximum absolute error over all camera pixels",
+  "results": [
+    {"device": "cpu", "precision": "float64", "relative_l2_error": 3.949634941456171e-16, "maximum_absolute_error": 6.071532165918825e-18},
+    {"device": "cpu", "precision": "float32", "relative_l2_error": 1.1855290571053593e-7, "maximum_absolute_error": 1.8823826273758892e-9},
+    {"device": "cuda", "precision": "float64", "relative_l2_error": 4.1093738489776615e-16, "maximum_absolute_error": 7.806255641895632e-18},
+    {"device": "cuda", "precision": "float32", "relative_l2_error": 1.39800245990097e-7, "maximum_absolute_error": 1.9950527107084892e-9}
+  ],
+  "reproduce": "python docs/cnn_validation/reproduce_forward_parity.py --device all --output parity-rerun.json",
+  "related_tests": "plenoptic_studio/tests/test_cnn_data.py also checks multiple wavelengths, nonzero charges including 4 and 6, and an odd pupil grid containing the singular center.",
+  "limitations": "This recorded number is not a worst-case bound over all hardware settings, coefficients, charges or numeric backends. Exact floating-point values may vary by environment. No CNN accuracy or experimental optical accuracy is inferred from forward-code parity."
+}

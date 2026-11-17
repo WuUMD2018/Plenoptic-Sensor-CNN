@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plenoptic-studio-cnn"
+version = "1.0.0"
+description = "Hardware-conditioned CNN wavefront reconstruction from plenoptic camera images"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2", "matplotlib>=3.8,<4", "PySide6>=6.6,<7", "torch>=2.7,<3"]
+
+[project.scripts]
+plenoptic-studio-cnn = "plenoptic_studio.gui:launch"
+
+[tool.setuptools.packages.find]
+include = ["plenoptic_studio*"]
+exclude = ["plenoptic_studio.tests*"]
+
+[tool.setuptools.package-data]
+plenoptic_studio = ["assets/*", "docs/*"]
+"plenoptic_studio.cnn" = ["checkpoints/*.pt", "checkpoints/*.json"]

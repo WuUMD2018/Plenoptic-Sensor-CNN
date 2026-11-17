@@ -1,0 +1,190 @@
+{
+  "parameters": {
+    "objective_diameter_mm": 10.0,
+    "objective_focal_mm": 400.0,
+    "mla_pitch_um": 150.0,
+    "mla_focal_mm": 5.0,
+    "beam_diameter_mm": 8.0,
+    "phase_ptp_rad": 6.0,
+    "pixel_um": 5.0,
+    "wavelength_nm": 633.0,
+    "bandwidth_nm": 0.1,
+    "vortex_charge": 4
+  },
+  "relative_weights": [
+    0.0,
+    0.0,
+    0.0,
+    0.6,
+    0.0,
+    0.25,
+    0.0,
+    0.15,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "similarity_definition": "100 \u00d7 max(0, 1 \u2212 circular_phase_RMSE / pi), after one global phase-offset alignment; residuals wrapped to [-pi, pi]. Report topological charge separately. This score is not experimental accuracy.",
+  "metadata": {
+    "reconstruction_method": "cnn",
+    "recovered_vortex_charge": 4,
+    "cnn_charge_confidence": 0.9999997615814209,
+    "cnn_charge_probabilities": [
+      1.9235760360724946e-15,
+      2.1532607511268176e-14,
+      1.8266806733890917e-08,
+      1.8247592947773228e-07,
+      0.9999997615814209,
+      1.3709565704900228e-09,
+      1.8260805090264398e-09
+    ],
+    "cnn_confidence_definition": "Softmax probability; not a calibrated accuracy guarantee.",
+    "inference_latency_ms": 457.3204999906011,
+    "preprocessing_latency_ms": 2.113299968186766,
+    "inference_latency_scope": "One model forward pass only; excludes optical generation, preprocessing, phase synthesis and scoring.",
+    "cnn_checkpoint": "C:\\Users\\wuche\\Documents\\Codex\\2026-11-16\\i-have-created-a-github-repository-2\\work\\cnn-development\\plenoptic_studio\\cnn\\checkpoints\\default.pt",
+    "cnn_schema_version": 1,
+    "cnn_checkpoint_sha256": "86f7b5647544655dbabbea326db07635dcf94a85b7b02c1374f80c940453dd48",
+    "cnn_architecture": "residual",
+    "cnn_device": "cpu",
+    "cnn_training_manifest_hash": "f38d3facb797c682a1e35ee6207f616c3c3093f5fcd0615bb744ee9d63d92743",
+    "cnn_training_scope": "Synthetic scalar-optics training; performance on experimental camera data requires independent validation.",
+    "cnn_hardware_fields": [
+      "objective_diameter_mm",
+      "objective_focal_mm",
+      "mla_pitch_um",
+      "mla_focal_mm",
+      "beam_diameter_mm",
+      "pixel_um",
+      "wavelength_nm",
+      "bandwidth_nm"
+    ],
+    "cnn_hardware_inputs": [
+      10.0,
+      400.0,
+      150.0,
+      5.0,
+      8.0,
+      5.0,
+      633.0,
+      0.10000000149011612
+    ],
+    "cnn_training_hardware_bounds": [
+      [
+        8.254154205322266,
+        11.981789588928223
+      ],
+      [
+        320.248779296875,
+        479.2705383300781
+      ],
+      [
+        125.75341796875,
+        174.1880645751953
+      ],
+      [
+        4.062434673309326,
+        5.97878360748291
+      ],
+      [
+        6.138111591339111,
+        8.757674217224121
+      ],
+      [
+        4.081717491149902,
+        5.799673557281494
+      ],
+      [
+        535.4417114257812,
+        767.1929321289062
+      ],
+      [
+        6.299999222392216e-05,
+        0.9979393482208252
+      ]
+    ],
+    "cnn_hardware_seen_in_training": true,
+    "cnn_domain_warnings": [],
+    "cnn_preprocessing": "Area resize to 128x128, divide by resized mean intensity, sqrt and log1p channels.",
+    "cnn_phase_basis": "Noll j2..21 in radians plus predicted integer charge 0..6 times atan2(y,x); piston removed.",
+    "camera_shape": [
+      210,
+      210
+    ],
+    "sampling_um": 5.0,
+    "camera_extent_mm": 1.05,
+    "pupil_resolution": 80,
+    "objective_nyquist_halfwidth_mm": 1.2658528931489927,
+    "numerical_backend": "PyTorch CNN inference; scalar optical forward simulation",
+    "spectral_samples": 3,
+    "spectral_wavelengths_nm": [
+      632.9264465744963,
+      633.0,
+      633.0735534255037
+    ],
+    "f_number_objective": 40.0,
+    "f_number_mla": 33.333333333333336,
+    "edge_energy_fraction": 0.00032899210048309023,
+    "elapsed_seconds": 0.9975027000182308,
+    "image_fit_error": 0.024571724896101946,
+    "similarity_definition": "100 \u00d7 max(0, 1 \u2212 circular_phase_RMSE / pi), after one global phase-offset alignment; residuals wrapped to [-pi, pi]. Report topological charge separately. This score is not experimental accuracy.",
+    "phase_comparison": "wrapped",
+    "wrapped_phase_comparison": true,
+    "input_vortex_charge": 4,
+    "vortex_charge_error": 0,
+    "input_winding_number": 4.0,
+    "reconstructed_winding_number": 4.0,
+    "vortex_spectral_convention": "Ideal achromatic exp(i*q*theta); smooth Zernike OPD scales as lambda_center/lambda. Gaussian amplitude; not a Laguerre-Gaussian radial mode.",
+    "model": "Scalar paraxial Fourier + Fresnel propagation; shared-focus 4f geometry; ideal lenses; midpoint pixel sampling; no detector noise.",
+    "requested_phase_ptp_rad": 6.0,
+    "actual_phase_ptp_rad": 28.696855759903883,
+    "actual_zernike_phase_ptp_rad": 6.0,
+    "validation_scope": "Synthetic noiseless same-forward-model comparison; CNN generalization depends on its training domain. Not experimental accuracy.",
+    "parameters": {
+      "objective_diameter_mm": 10.0,
+      "objective_focal_mm": 400.0,
+      "mla_pitch_um": 150.0,
+      "mla_focal_mm": 5.0,
+      "beam_diameter_mm": 8.0,
+      "phase_ptp_rad": 6.0,
+      "pixel_um": 5.0,
+      "wavelength_nm": 633.0,
+      "bandwidth_nm": 0.1,
+      "vortex_charge": 4
+    },
+    "relative_weights": [
+      0.0,
+      0.0,
+      0.0,
+      0.6,
+      0.0,
+      0.25,
+      0.0,
+      0.15,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "warnings": []
+}

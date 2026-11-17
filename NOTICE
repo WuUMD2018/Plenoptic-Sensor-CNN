@@ -1,0 +1,12 @@
+This project extends Plenoptic Studio v1.2 from
+https://github.com/WuUMD2018/Plenoptic-Sensor-in-Python
+commit f4f5a82b543fe8312c54ebfe07d2a22cf735713e.
+
+The inherited simulator, GUI, assets, examples, documentation and tests remain
+subject to their upstream MIT license, retained in LICENSE-UPSTREAM-MIT.
+The repository's original CC0 LICENSE is retained for its new contributions.
+These notices do not relicense third-party Python dependencies or research papers.
+
+Historical documentation and example figures describe the upstream conventional
+simulation. They are not evidence of CNN accuracy. Current measured CNN results
+and method distinctions are documented in README.md and docs/cnn_validation/.

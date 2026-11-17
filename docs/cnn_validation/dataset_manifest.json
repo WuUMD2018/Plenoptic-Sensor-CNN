@@ -1,0 +1,1876 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "seed": 20261118,
+  "profile": "full",
+  "created_utc": "2026-11-17T01:46:36.731126+00:00",
+  "hardware_fields": [
+    "objective_diameter_mm",
+    "objective_focal_mm",
+    "mla_pitch_um",
+    "mla_focal_mm",
+    "beam_diameter_mm",
+    "pixel_um",
+    "wavelength_nm",
+    "bandwidth_nm"
+  ],
+  "coefficient_noll_indices": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "charge_classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "designs": [
+    {
+      "hardware_id": 0,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 10.0,
+        "objective_focal_mm": 400.0,
+        "mla_pitch_um": 150.0,
+        "mla_focal_mm": 5.0,
+        "beam_diameter_mm": 8.0,
+        "pixel_um": 5.0,
+        "wavelength_nm": 633.0,
+        "bandwidth_nm": 0.1
+      }
+    },
+    {
+      "hardware_id": 1,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 10.426277514270225,
+        "objective_focal_mm": 426.4150525104774,
+        "mla_pitch_um": 150.48513816193866,
+        "mla_focal_mm": 5.670701902010263,
+        "beam_diameter_mm": 6.138111762901926,
+        "pixel_um": 4.0817172779901485,
+        "wavelength_nm": 756.9758859839069,
+        "bandwidth_nm": 0.5460704414966893
+      }
+    },
+    {
+      "hardware_id": 2,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 10.729987905836873,
+        "objective_focal_mm": 469.0376281806194,
+        "mla_pitch_um": 144.61151032754324,
+        "mla_focal_mm": 5.841275618406542,
+        "beam_diameter_mm": 8.713936547750174,
+        "pixel_um": 5.419044890543051,
+        "wavelength_nm": 642.344450305073,
+        "bandwidth_nm": 0.5239773147022313
+      }
+    },
+    {
+      "hardware_id": 3,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 10.631312150506837,
+        "objective_focal_mm": 399.35209406448166,
+        "mla_pitch_um": 147.29541782129135,
+        "mla_focal_mm": 4.11368201404154,
+        "beam_diameter_mm": 7.182701369388202,
+        "pixel_um": 5.038852464469247,
+        "wavelength_nm": 693.9417848286553,
+        "bandwidth_nm": 0.3488422116780071
+      }
+    },
+    {
+      "hardware_id": 4,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 8.581791707904284,
+        "objective_focal_mm": 369.93804448192395,
+        "mla_pitch_um": 171.23087011640578,
+        "mla_focal_mm": 5.934797587105557,
+        "beam_diameter_mm": 6.211565742837171,
+        "pixel_um": 5.318092577411037,
+        "wavelength_nm": 703.0564564500668,
+        "bandwidth_nm": 0.20546363041507054
+      }
+    },
+    {
+      "hardware_id": 5,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 11.410619034982142,
+        "objective_focal_mm": 468.2022306938001,
+        "mla_pitch_um": 155.0462514327991,
+        "mla_focal_mm": 5.800989117830257,
+        "beam_diameter_mm": 7.368733042865903,
+        "pixel_um": 5.309587619064397,
+        "wavelength_nm": 669.7513911017718,
+        "bandwidth_nm": 0.8489603009683503
+      }
+    },
+    {
+      "hardware_id": 6,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 11.289367900602144,
+        "objective_focal_mm": 424.62071488699735,
+        "mla_pitch_um": 166.6751436043035,
+        "mla_focal_mm": 4.526210326550178,
+        "beam_diameter_mm": 7.318431231881078,
+        "pixel_um": 4.457298554820664,
+        "wavelength_nm": 572.2723391915871,
+        "bandwidth_nm": 6.299999278636115e-05
+      }
+    },
+    {
+      "hardware_id": 7,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 10.57329193720281,
+        "objective_focal_mm": 386.6511103608713,
+        "mla_pitch_um": 161.97299428631982,
+        "mla_focal_mm": 4.44126025855187,
+        "beam_diameter_mm": 7.8940052107247,
+        "pixel_um": 5.541280932460088,
+        "wavelength_nm": 749.087834766709,
+        "bandwidth_nm": 0.7157178113883463
+      }
+    },
+    {
+      "hardware_id": 8,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 9.384822470861998,
+        "objective_focal_mm": 420.55314039932716,
+        "mla_pitch_um": 143.6532680900829,
+        "mla_focal_mm": 5.093834079364914,
+        "beam_diameter_mm": 8.621826462338664,
+        "pixel_um": 4.202715287501931,
+        "wavelength_nm": 535.4932119159682,
+        "bandwidth_nm": 0.10755415299370596
+      }
+    },
+    {
+      "hardware_id": 9,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 10.308240662437946,
+        "objective_focal_mm": 413.54000493562916,
+        "mla_pitch_um": 158.49468671717284,
+        "mla_focal_mm": 5.974744568666983,
+        "beam_diameter_mm": 7.4339669507395465,
+        "pixel_um": 5.588573405524761,
+        "wavelength_nm": 656.4718082771917,
+        "bandwidth_nm": 0.21995225409927777
+      }
+    },
+    {
+      "hardware_id": 10,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 11.931564932771975,
+        "objective_focal_mm": 410.32483225429644,
+        "mla_pitch_um": 170.29340077093747,
+        "mla_focal_mm": 4.668470138166427,
+        "beam_diameter_mm": 7.134412803764138,
+        "pixel_um": 4.75527131699979,
+        "wavelength_nm": 595.7571034870921,
+        "bandwidth_nm": 0.5390615719633821
+      }
+    },
+    {
+      "hardware_id": 11,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 9.94383800612793,
+        "objective_focal_mm": 461.60583836590143,
+        "mla_pitch_um": 140.1601434136745,
+        "mla_focal_mm": 5.1990717013861545,
+        "beam_diameter_mm": 7.944494228967432,
+        "pixel_um": 5.799673480591228,
+        "wavelength_nm": 579.0068454462006,
+        "bandwidth_nm": 0.05018661164050142
+      }
+    },
+    {
+      "hardware_id": 12,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 9.375094639861116,
+        "objective_focal_mm": 366.20023942605235,
+        "mla_pitch_um": 149.7461550062721,
+        "mla_focal_mm": 4.89782393396464,
+        "beam_diameter_mm": 7.643209635882647,
+        "pixel_um": 4.520723658512143,
+        "wavelength_nm": 634.5409925476731,
+        "bandwidth_nm": 0.7113987715544217
+      }
+    },
+    {
+      "hardware_id": 13,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 10.229957184411465,
+        "objective_focal_mm": 350.9799841085325,
+        "mla_pitch_um": 174.18805900766398,
+        "mla_focal_mm": 5.86990544253066,
+        "beam_diameter_mm": 7.227015752860235,
+        "pixel_um": 5.304663069939392,
+        "wavelength_nm": 624.953419361629,
+        "bandwidth_nm": 0.9979393194324492
+      }
+    },
+    {
+      "hardware_id": 14,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 11.04060130116464,
+        "objective_focal_mm": 405.6566248234295,
+        "mla_pitch_um": 161.40960119842822,
+        "mla_focal_mm": 5.476979008183661,
+        "beam_diameter_mm": 8.651348125144603,
+        "pixel_um": 5.658304444830421,
+        "wavelength_nm": 652.0206713840935,
+        "bandwidth_nm": 0.8962309071429106
+      }
+    },
+    {
+      "hardware_id": 15,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 9.30145504272259,
+        "objective_focal_mm": 454.74942187649697,
+        "mla_pitch_um": 140.0780154791291,
+        "mla_focal_mm": 5.018992423651051,
+        "beam_diameter_mm": 6.731964129844056,
+        "pixel_um": 4.240780603972784,
+        "wavelength_nm": 738.6554510974954,
+        "bandwidth_nm": 0.09428424742204311
+      }
+    },
+    {
+      "hardware_id": 16,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 11.81914572888825,
+        "objective_focal_mm": 466.98244070246,
+        "mla_pitch_um": 145.18541377280314,
+        "mla_focal_mm": 4.6189329530495735,
+        "beam_diameter_mm": 6.457936596254498,
+        "pixel_um": 4.531130107027593,
+        "wavelength_nm": 557.606912350733,
+        "bandwidth_nm": 0.5237460493477283
+      }
+    },
+    {
+      "hardware_id": 17,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 9.980478059601499,
+        "objective_focal_mm": 455.83692174581506,
+        "mla_pitch_um": 145.05157038590565,
+        "mla_focal_mm": 4.508333004835143,
+        "beam_diameter_mm": 8.598817651720697,
+        "pixel_um": 4.631395991055264,
+        "wavelength_nm": 567.8600628879251,
+        "bandwidth_nm": 0.2581992957957122
+      }
+    },
+    {
+      "hardware_id": 18,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 10.218470562018773,
+        "objective_focal_mm": 464.6971510310564,
+        "mla_pitch_um": 160.15578023913218,
+        "mla_focal_mm": 5.977080251772799,
+        "beam_diameter_mm": 7.777878655751071,
+        "pixel_um": 4.637781963073425,
+        "wavelength_nm": 556.2091459717942,
+        "bandwidth_nm": 0.6870556771550126
+      }
+    },
+    {
+      "hardware_id": 19,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 9.8622384379243,
+        "objective_focal_mm": 456.69498039522205,
+        "mla_pitch_um": 130.8007893634326,
+        "mla_focal_mm": 5.9128251776870115,
+        "beam_diameter_mm": 6.932341040705163,
+        "pixel_um": 5.383669401274152,
+        "wavelength_nm": 571.2079625483816,
+        "bandwidth_nm": 0.8834997611745378
+      }
+    },
+    {
+      "hardware_id": 20,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 11.321112469293368,
+        "objective_focal_mm": 479.27053557870886,
+        "mla_pitch_um": 137.44538998796375,
+        "mla_focal_mm": 4.062434667170185,
+        "beam_diameter_mm": 7.73514990389556,
+        "pixel_um": 5.4582432291692395,
+        "wavelength_nm": 728.4918317695717,
+        "bandwidth_nm": 0.013231248522802108
+      }
+    },
+    {
+      "hardware_id": 21,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 9.494097687131134,
+        "objective_focal_mm": 454.4533061331754,
+        "mla_pitch_um": 172.32900286387638,
+        "mla_focal_mm": 5.735427100566208,
+        "beam_diameter_mm": 6.533400776265042,
+        "pixel_um": 4.219249078179032,
+        "wavelength_nm": 683.9015128018444,
+        "bandwidth_nm": 0.8175714149082068
+      }
+    },
+    {
+      "hardware_id": 22,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 10.34312778696188,
+        "objective_focal_mm": 454.9371667731149,
+        "mla_pitch_um": 173.86960120263882,
+        "mla_focal_mm": 5.298743686045041,
+        "beam_diameter_mm": 6.9841831377297074,
+        "pixel_um": 5.409989733191738,
+        "wavelength_nm": 724.0247701252463,
+        "bandwidth_nm": 0.3173677154607464
+      }
+    },
+    {
+      "hardware_id": 23,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 9.209957303655388,
+        "objective_focal_mm": 330.8325249512461,
+        "mla_pitch_um": 169.97342144318196,
+        "mla_focal_mm": 4.812052402821363,
+        "beam_diameter_mm": 6.162479349607709,
+        "pixel_um": 5.410904134264811,
+        "wavelength_nm": 535.4416901410538,
+        "bandwidth_nm": 0.5957143541751541
+      }
+    },
+    {
+      "hardware_id": 24,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 9.776234132319905,
+        "objective_focal_mm": 414.0461430897369,
+        "mla_pitch_um": 152.41247604156513,
+        "mla_focal_mm": 5.167651045013251,
+        "beam_diameter_mm": 8.757674553523032,
+        "pixel_um": 5.284738531187909,
+        "wavelength_nm": 597.8196420870689,
+        "bandwidth_nm": 0.469856741044853
+      }
+    },
+    {
+      "hardware_id": 25,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 9.431100555368154,
+        "objective_focal_mm": 429.6956019320345,
+        "mla_pitch_um": 156.78410859110556,
+        "mla_focal_mm": 4.7013864414903335,
+        "beam_diameter_mm": 7.5745077698469245,
+        "pixel_um": 5.445136806391223,
+        "wavelength_nm": 730.5237742883141,
+        "bandwidth_nm": 0.6023199818729303
+      }
+    },
+    {
+      "hardware_id": 26,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 10.896400724176136,
+        "objective_focal_mm": 321.08912413251375,
+        "mla_pitch_um": 156.76125600298815,
+        "mla_focal_mm": 4.563538085428966,
+        "beam_diameter_mm": 7.7847421472295135,
+        "pixel_um": 4.73766374735802,
+        "wavelength_nm": 644.8989933390968,
+        "bandwidth_nm": 0.529094730077911
+      }
+    },
+    {
+      "hardware_id": 27,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 8.719881890581537,
+        "objective_focal_mm": 320.2487719524187,
+        "mla_pitch_um": 136.92230555308032,
+        "mla_focal_mm": 4.256274308892685,
+        "beam_diameter_mm": 6.818247178957536,
+        "pixel_um": 4.489878738535794,
+        "wavelength_nm": 767.192956398304,
+        "bandwidth_nm": 0.1729740509462543
+      }
+    },
+    {
+      "hardware_id": 28,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 9.693642499779527,
+        "objective_focal_mm": 446.7019403115832,
+        "mla_pitch_um": 129.8231784032931,
+        "mla_focal_mm": 5.851891455284446,
+        "beam_diameter_mm": 6.4133555197977925,
+        "pixel_um": 5.111996205408848,
+        "wavelength_nm": 627.2773097911027,
+        "bandwidth_nm": 0.13023070204001086
+      }
+    },
+    {
+      "hardware_id": 29,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 8.254154447676589,
+        "objective_focal_mm": 453.8577667390258,
+        "mla_pitch_um": 140.4458605929666,
+        "mla_focal_mm": 4.280699803430076,
+        "beam_diameter_mm": 7.9475786009550955,
+        "pixel_um": 5.360425160048198,
+        "wavelength_nm": 660.7779922081306,
+        "bandwidth_nm": 0.1605254690499074
+      }
+    },
+    {
+      "hardware_id": 30,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 11.981790026710518,
+        "objective_focal_mm": 459.46031812868506,
+        "mla_pitch_um": 125.75341962870169,
+        "mla_focal_mm": 4.179500930173454,
+        "beam_diameter_mm": 7.733980838614627,
+        "pixel_um": 4.314172198432815,
+        "wavelength_nm": 565.0674660361574,
+        "bandwidth_nm": 0.11730410628555821
+      }
+    },
+    {
+      "hardware_id": 31,
+      "group": "seen",
+      "parameters": {
+        "objective_diameter_mm": 8.601203466747524,
+        "objective_focal_mm": 439.0102824985787,
+        "mla_pitch_um": 146.86136063182562,
+        "mla_focal_mm": 5.9787836959291205,
+        "beam_diameter_mm": 7.823718336186026,
+        "pixel_um": 5.1292989134974345,
+        "wavelength_nm": 571.8694889380232,
+        "bandwidth_nm": 0.3809886486133891
+      }
+    },
+    {
+      "hardware_id": 100,
+      "group": "ood_interpolation",
+      "parameters": {
+        "objective_diameter_mm": 8.19359485752856,
+        "objective_focal_mm": 371.33345355359404,
+        "mla_pitch_um": 143.69525706424076,
+        "mla_focal_mm": 4.510611658730511,
+        "beam_diameter_mm": 7.209345600380008,
+        "pixel_um": 4.866436656605694,
+        "wavelength_nm": 608.4712145659397,
+        "bandwidth_nm": 0.7320135530953681
+      }
+    },
+    {
+      "hardware_id": 101,
+      "group": "ood_interpolation",
+      "parameters": {
+        "objective_diameter_mm": 8.838366989845719,
+        "objective_focal_mm": 370.9282964939284,
+        "mla_pitch_um": 128.80630399834786,
+        "mla_focal_mm": 4.634372716280438,
+        "beam_diameter_mm": 8.762290442429881,
+        "pixel_um": 4.4327120685564285,
+        "wavelength_nm": 630.3228728828269,
+        "bandwidth_nm": 0.47188644282823977
+      }
+    },
+    {
+      "hardware_id": 102,
+      "group": "ood_interpolation",
+      "parameters": {
+        "objective_diameter_mm": 10.383951896132213,
+        "objective_focal_mm": 374.0841729087745,
+        "mla_pitch_um": 158.51744829739812,
+        "mla_focal_mm": 4.865937542746913,
+        "beam_diameter_mm": 8.595943182190382,
+        "pixel_um": 4.1738899663183515,
+        "wavelength_nm": 580.4524390672,
+        "bandwidth_nm": 0.3204850488207531
+      }
+    },
+    {
+      "hardware_id": 103,
+      "group": "ood_interpolation",
+      "parameters": {
+        "objective_diameter_mm": 10.083482012044028,
+        "objective_focal_mm": 335.3315714203838,
+        "mla_pitch_um": 164.39243670953746,
+        "mla_focal_mm": 4.753415498947994,
+        "beam_diameter_mm": 8.072886334157516,
+        "pixel_um": 4.697264949442094,
+        "wavelength_nm": 546.9751836711401,
+        "bandwidth_nm": 0.233626475342122
+      }
+    },
+    {
+      "hardware_id": 104,
+      "group": "ood_interpolation",
+      "parameters": {
+        "objective_diameter_mm": 11.230888258841295,
+        "objective_focal_mm": 435.816083243282,
+        "mla_pitch_um": 173.01760046282035,
+        "mla_focal_mm": 4.8402317034048945,
+        "beam_diameter_mm": 7.750012958459635,
+        "pixel_um": 4.734504071311478,
+        "wavelength_nm": 597.0806960458762,
+        "bandwidth_nm": 0.8884068814314927
+      }
+    },
+    {
+      "hardware_id": 105,
+      "group": "ood_interpolation",
+      "parameters": {
+        "objective_diameter_mm": 9.935506692832888,
+        "objective_focal_mm": 339.35769528151843,
+        "mla_pitch_um": 129.40638728507244,
+        "mla_focal_mm": 4.270287574164506,
+        "beam_diameter_mm": 8.748454553335016,
+        "pixel_um": 5.931183024950702,
+        "wavelength_nm": 625.3464916199848,
+        "bandwidth_nm": 0.1341321922555775
+      }
+    },
+    {
+      "hardware_id": 106,
+      "group": "ood_interpolation",
+      "parameters": {
+        "objective_diameter_mm": 8.572944180125358,
+        "objective_focal_mm": 431.4880441098079,
+        "mla_pitch_um": 161.32830502273148,
+        "mla_focal_mm": 5.369309355321055,
+        "beam_diameter_mm": 6.0918783864800075,
+        "pixel_um": 4.205186264717126,
+        "wavelength_nm": 535.7050182804983,
+        "bandwidth_nm": 0.2157780267782119
+      }
+    },
+    {
+      "hardware_id": 107,
+      "group": "ood_interpolation",
+      "parameters": {
+        "objective_diameter_mm": 9.659320372277662,
+        "objective_focal_mm": 332.41060964131486,
+        "mla_pitch_um": 159.66148676113312,
+        "mla_focal_mm": 4.420874597298481,
+        "beam_diameter_mm": 8.801166404373548,
+        "pixel_um": 5.677920539412178,
+        "wavelength_nm": 711.7892690562571,
+        "bandwidth_nm": 0.949777363307909
+      }
+    },
+    {
+      "hardware_id": 200,
+      "group": "ood_extrapolation",
+      "parameters": {
+        "objective_diameter_mm": 12.581557641283819,
+        "objective_focal_mm": 428.608225436419,
+        "mla_pitch_um": 139.87994334708543,
+        "mla_focal_mm": 4.181238306119457,
+        "beam_diameter_mm": 7.399670922606818,
+        "pixel_um": 5.598549354645581,
+        "wavelength_nm": 573.1718200318716,
+        "bandwidth_nm": 0.2634994841282574
+      }
+    },
+    {
+      "hardware_id": 201,
+      "group": "ood_extrapolation",
+      "parameters": {
+        "objective_diameter_mm": 11.961313118789908,
+        "objective_focal_mm": 587.813506027273,
+        "mla_pitch_um": 171.89115872201836,
+        "mla_focal_mm": 4.8431170984237335,
+        "beam_diameter_mm": 6.371949631587948,
+        "pixel_um": 4.1107103413510915,
+        "wavelength_nm": 675.4647244541568,
+        "bandwidth_nm": 0.6910686339435869
+      }
+    },
+    {
+      "hardware_id": 202,
+      "group": "ood_extrapolation",
+      "parameters": {
+        "objective_diameter_mm": 10.570908020429794,
+        "objective_focal_mm": 442.5462308920151,
+        "mla_pitch_um": 189.53887877061888,
+        "mla_focal_mm": 4.9629846411236205,
+        "beam_diameter_mm": 7.233153245678486,
+        "pixel_um": 5.801813561991829,
+        "wavelength_nm": 652.7512105183546,
+        "bandwidth_nm": 0.7152030668581122
+      }
+    },
+    {
+      "hardware_id": 203,
+      "group": "ood_extrapolation",
+      "parameters": {
+        "objective_diameter_mm": 10.200781920180692,
+        "objective_focal_mm": 606.3277580152181,
+        "mla_pitch_um": 129.96725055633095,
+        "mla_focal_mm": 6.518601780739184,
+        "beam_diameter_mm": 7.955530769303726,
+        "pixel_um": 5.581586146351902,
+        "wavelength_nm": 673.9341935510188,
+        "bandwidth_nm": 0.7046951976803798
+      }
+    },
+    {
+      "hardware_id": 204,
+      "group": "ood_extrapolation",
+      "parameters": {
+        "objective_diameter_mm": 9.970913002617596,
+        "objective_focal_mm": 397.14697120467935,
+        "mla_pitch_um": 170.46567273367728,
+        "mla_focal_mm": 4.710676021315304,
+        "beam_diameter_mm": 9.953647945288463,
+        "pixel_um": 5.9676032848079625,
+        "wavelength_nm": 666.9197111878664,
+        "bandwidth_nm": 0.6653804417206581
+      }
+    },
+    {
+      "hardware_id": 205,
+      "group": "ood_extrapolation",
+      "parameters": {
+        "objective_diameter_mm": 11.266758258132054,
+        "objective_focal_mm": 421.9646096091395,
+        "mla_pitch_um": 135.23994446563344,
+        "mla_focal_mm": 4.620093969853894,
+        "beam_diameter_mm": 6.125191783960641,
+        "pixel_um": 7.369181793142634,
+        "wavelength_nm": 697.9711026260364,
+        "bandwidth_nm": 0.47032688711680914
+      }
+    },
+    {
+      "hardware_id": 206,
+      "group": "ood_extrapolation",
+      "parameters": {
+        "objective_diameter_mm": 9.428044418666731,
+        "objective_focal_mm": 425.05559307680255,
+        "mla_pitch_um": 147.24783650709546,
+        "mla_focal_mm": 4.718539430412913,
+        "beam_diameter_mm": 7.4020381382835,
+        "pixel_um": 4.998616618019815,
+        "wavelength_nm": 470.95662943021523,
+        "bandwidth_nm": 0.15159409415905278
+      }
+    },
+    {
+      "hardware_id": 207,
+      "group": "ood_extrapolation",
+      "parameters": {
+        "objective_diameter_mm": 11.515598825876424,
+        "objective_focal_mm": 468.0260449993111,
+        "mla_pitch_um": 131.80400954373778,
+        "mla_focal_mm": 4.574393206032221,
+        "beam_diameter_mm": 7.719690207263452,
+        "pixel_um": 5.575883683316537,
+        "wavelength_nm": 762.5577536472643,
+        "bandwidth_nm": 6.97545251744657
+      }
+    }
+  ],
+  "sampling": {
+    "pupil_resolution": 80,
+    "camera_min": 192,
+    "image_size": 128
+  },
+  "generation_precision": "float32",
+  "generation_device": "cuda",
+  "environment": {
+    "python": "3.13.2",
+    "numpy": "2.5.5",
+    "torch": "2.14.1+cu130"
+  },
+  "preprocessing": {
+    "resize": "area",
+    "normalization": "divide resized intensity by its per-image mean",
+    "channels": [
+      "sqrt(mean_normalized_intensity)",
+      "log1p(mean_normalized_intensity)"
+    ],
+    "storage_dtype": "float16",
+    "hardware_input": "eight raw physical parameters only",
+    "excluded_inputs": [
+      "charge",
+      "phase_ptp_rad",
+      "Zernike coefficients"
+    ]
+  },
+  "labels": {
+    "coefficient_units": "radians at central wavelength",
+    "positive_smooth_ptp_rad": [
+      0.05,
+      8.0
+    ],
+    "mixture_names": {
+      "0": "pure_vortex_or_flat",
+      "1": "single_zernike",
+      "2": "sparse_signed",
+      "3": "dense_signed"
+    },
+    "mixture_probabilities_train_ood": [
+      0.1,
+      0.15,
+      0.5,
+      0.25
+    ],
+    "mixture_probabilities_val_test": [
+      0.0,
+      0.2,
+      0.55,
+      0.25
+    ],
+    "charge_sampling": "balanced globally per split, independently shuffled",
+    "flat_cases": "Exact zero-smooth-phase cases occur only in train and hardware-held-out OOD; val/test use continuous positive amplitudes to avoid deterministic pure-image leakage."
+  },
+  "domain": {
+    "seen_bounds": {
+      "objective_diameter_mm": [
+        8.0,
+        12.0
+      ],
+      "objective_focal_mm": [
+        320.0,
+        480.0
+      ],
+      "mla_pitch_um": [
+        125.0,
+        175.0
+      ],
+      "mla_focal_mm": [
+        4.0,
+        6.0
+      ],
+      "beam_diameter_mm": [
+        6.0,
+        9.0
+      ],
+      "pixel_um": [
+        4.0,
+        6.0
+      ],
+      "wavelength_nm": [
+        532.0,
+        780.0
+      ],
+      "bandwidth_nm": [
+        0.0,
+        1.0
+      ]
+    },
+    "default_hardware_fraction_seen_splits": 0.25,
+    "constraints": "objective f-number strictly exceeds MLA f-number; beam diameter <= objective diameter",
+    "ood_interpolation": "unseen designs inside training parameter bounds",
+    "ood_extrapolation": "unseen designs with at least one parameter outside training bounds"
+  },
+  "physics": "Noiseless scalar coherent Gaussian beam; ideal achromatic vortex exp(i*q*theta); Zernike OPD wavelength scaling; incoherent spectral intensity sum; calibrated OpticalModel matrices.",
+  "source_hashes": {
+    "optics.py": "7ed0a328add8b638a5a11a57e897f0210472245df5075d371fea9ab7377af463",
+    "forward.py": "67bae9ee9640a727a2f1eefa9b08b95ff2f33b9aa3c709cae11f6ffa76ac9224",
+    "data.py": "3b82ba16af74fa24a9fb4b4250d69aa46dfc6d3ae432e5c1c9aef94b8f0ffabf"
+  },
+  "splits": {
+    "train": {
+      "count": 100000,
+      "seed_sequence": [
+        20261118,
+        0,
+        913
+      ],
+      "files": {
+        "images": {
+          "file": "train/images.npy",
+          "shape": [
+            100000,
+            2,
+            128,
+            128
+          ],
+          "dtype": "float16",
+          "sha256": "e5296184d4645f2c476651423fc8d8b58a65991884b1e3f2c613906923d32633"
+        },
+        "hardware": {
+          "file": "train/hardware.npy",
+          "shape": [
+            100000,
+            8
+          ],
+          "dtype": "float32",
+          "sha256": "695d74cbbcbaeaf05de7a66181bee85efe9f01eef679f4128c02d042221bf397"
+        },
+        "coefficients": {
+          "file": "train/coefficients.npy",
+          "shape": [
+            100000,
+            20
+          ],
+          "dtype": "float32",
+          "sha256": "2ab067d1a6c38deef5aea00be2d8e8c6982e9ef5af132f2438af0bfb9e8125f7"
+        },
+        "charges": {
+          "file": "train/charges.npy",
+          "shape": [
+            100000
+          ],
+          "dtype": "int64",
+          "sha256": "44a10d4003a405c049a5c30051bbfa568e178ed4fdfebed6171a69d047d86024"
+        },
+        "hardware_id": {
+          "file": "train/hardware_id.npy",
+          "shape": [
+            100000
+          ],
+          "dtype": "int32",
+          "sha256": "f28ebf643cb7d9077dec7b1e3eb80c77a8e49e1eeab3bdda5b134543c796b1c8"
+        },
+        "sample_id": {
+          "file": "train/sample_id.npy",
+          "shape": [
+            100000
+          ],
+          "dtype": "int64",
+          "sha256": "d1a10b82c6da1de4a130e272a186d82ebadeab4021e46fd14e0aeae2fc1979cf"
+        },
+        "smooth_ptp": {
+          "file": "train/smooth_ptp.npy",
+          "shape": [
+            100000
+          ],
+          "dtype": "float32",
+          "sha256": "56eeeaf24552317314ce20de5aabb20b68544690d39300267b4325ab2d43418c"
+        },
+        "mixture_kind": {
+          "file": "train/mixture_kind.npy",
+          "shape": [
+            100000
+          ],
+          "dtype": "uint8",
+          "sha256": "680f6a9b6693a01a0fcb3bf1a92d3e25a83c2044f039a3aab3cd000363c6fa20"
+        }
+      },
+      "charge_counts": [
+        14286,
+        14286,
+        14286,
+        14286,
+        14286,
+        14285,
+        14285
+      ],
+      "mixture_counts": [
+        9862,
+        15103,
+        50011,
+        25024
+      ],
+      "hardware_counts": {
+        "0": 25000,
+        "1": 2419,
+        "2": 2419,
+        "3": 2420,
+        "4": 2419,
+        "5": 2420,
+        "6": 2419,
+        "7": 2419,
+        "8": 2419,
+        "9": 2419,
+        "10": 2419,
+        "11": 2419,
+        "12": 2419,
+        "13": 2419,
+        "14": 2419,
+        "15": 2420,
+        "16": 2419,
+        "17": 2420,
+        "18": 2419,
+        "19": 2419,
+        "20": 2420,
+        "21": 2420,
+        "22": 2420,
+        "23": 2420,
+        "24": 2420,
+        "25": 2420,
+        "26": 2420,
+        "27": 2419,
+        "28": 2419,
+        "29": 2419,
+        "30": 2419,
+        "31": 2419
+      },
+      "native_camera_shapes": {
+        "0": [
+          210,
+          210
+        ],
+        "1": [
+          264,
+          264
+        ],
+        "2": [
+          192,
+          192
+        ],
+        "3": [
+          210,
+          210
+        ],
+        "4": [
+          232,
+          232
+        ],
+        "5": [
+          210,
+          210
+        ],
+        "6": [
+          264,
+          264
+        ],
+        "7": [
+          210,
+          210
+        ],
+        "8": [
+          240,
+          240
+        ],
+        "9": [
+          200,
+          200
+        ],
+        "10": [
+          252,
+          252
+        ],
+        "11": [
+          192,
+          192
+        ],
+        "12": [
+          240,
+          240
+        ],
+        "13": [
+          232,
+          232
+        ],
+        "14": [
+          200,
+          200
+        ],
+        "15": [
+          240,
+          240
+        ],
+        "16": [
+          226,
+          226
+        ],
+        "17": [
+          220,
+          220
+        ],
+        "18": [
+          242,
+          242
+        ],
+        "19": [
+          192,
+          192
+        ],
+        "20": [
+          192,
+          192
+        ],
+        "21": [
+          288,
+          288
+        ],
+        "22": [
+          226,
+          226
+        ],
+        "23": [
+          220,
+          220
+        ],
+        "24": [
+          210,
+          210
+        ],
+        "25": [
+          210,
+          210
+        ],
+        "26": [
+          240,
+          240
+        ],
+        "27": [
+          216,
+          216
+        ],
+        "28": [
+          192,
+          192
+        ],
+        "29": [
+          192,
+          192
+        ],
+        "30": [
+          210,
+          210
+        ],
+        "31": [
+          210,
+          210
+        ]
+      }
+    },
+    "val": {
+      "count": 10000,
+      "seed_sequence": [
+        20261118,
+        1,
+        913
+      ],
+      "files": {
+        "images": {
+          "file": "val/images.npy",
+          "shape": [
+            10000,
+            2,
+            128,
+            128
+          ],
+          "dtype": "float16",
+          "sha256": "d4308eb0564bdbd7436023d18c7af3872845557962545d33f67c79c319889e26"
+        },
+        "hardware": {
+          "file": "val/hardware.npy",
+          "shape": [
+            10000,
+            8
+          ],
+          "dtype": "float32",
+          "sha256": "95d064f73761394a1be46ca361d87441bddeaa037f08189e8722c97eee5fb69a"
+        },
+        "coefficients": {
+          "file": "val/coefficients.npy",
+          "shape": [
+            10000,
+            20
+          ],
+          "dtype": "float32",
+          "sha256": "e74e2da13153544a0496c1c74deb6b4a2425b580836b4aee38febc77aeb3565a"
+        },
+        "charges": {
+          "file": "val/charges.npy",
+          "shape": [
+            10000
+          ],
+          "dtype": "int64",
+          "sha256": "0a6279fa05e7a26b4f173c9cd21c01d89330799a98b52b0da353e8e0e07e03d1"
+        },
+        "hardware_id": {
+          "file": "val/hardware_id.npy",
+          "shape": [
+            10000
+          ],
+          "dtype": "int32",
+          "sha256": "340076c9bb624208455b7f966219a81de42d545b2443154863650de5921c240e"
+        },
+        "sample_id": {
+          "file": "val/sample_id.npy",
+          "shape": [
+            10000
+          ],
+          "dtype": "int64",
+          "sha256": "e979ce789056b6546cd49ac39b0c18f3cd27191e5bcb2ab7e8d4e3c7174a01e3"
+        },
+        "smooth_ptp": {
+          "file": "val/smooth_ptp.npy",
+          "shape": [
+            10000
+          ],
+          "dtype": "float32",
+          "sha256": "29ca85e438eaeecc31b3482a3066eefc35c2904bae428b1f1617666ccf165ccb"
+        },
+        "mixture_kind": {
+          "file": "val/mixture_kind.npy",
+          "shape": [
+            10000
+          ],
+          "dtype": "uint8",
+          "sha256": "d589d8dd23e4c81370fa64800dc55335e00740091346dd9013e8a532284d1618"
+        }
+      },
+      "charge_counts": [
+        1429,
+        1429,
+        1429,
+        1429,
+        1428,
+        1428,
+        1428
+      ],
+      "mixture_counts": [
+        0,
+        1920,
+        5543,
+        2537
+      ],
+      "hardware_counts": {
+        "0": 2500,
+        "1": 242,
+        "2": 242,
+        "3": 242,
+        "4": 242,
+        "5": 242,
+        "6": 242,
+        "7": 242,
+        "8": 242,
+        "9": 242,
+        "10": 242,
+        "11": 242,
+        "12": 242,
+        "13": 242,
+        "14": 242,
+        "15": 242,
+        "16": 242,
+        "17": 242,
+        "18": 242,
+        "19": 242,
+        "20": 241,
+        "21": 241,
+        "22": 242,
+        "23": 242,
+        "24": 242,
+        "25": 242,
+        "26": 242,
+        "27": 242,
+        "28": 242,
+        "29": 242,
+        "30": 242,
+        "31": 242
+      },
+      "native_camera_shapes": {
+        "0": [
+          210,
+          210
+        ],
+        "1": [
+          264,
+          264
+        ],
+        "2": [
+          192,
+          192
+        ],
+        "3": [
+          210,
+          210
+        ],
+        "4": [
+          232,
+          232
+        ],
+        "5": [
+          210,
+          210
+        ],
+        "6": [
+          264,
+          264
+        ],
+        "7": [
+          210,
+          210
+        ],
+        "8": [
+          240,
+          240
+        ],
+        "9": [
+          200,
+          200
+        ],
+        "10": [
+          252,
+          252
+        ],
+        "11": [
+          192,
+          192
+        ],
+        "12": [
+          240,
+          240
+        ],
+        "13": [
+          232,
+          232
+        ],
+        "14": [
+          200,
+          200
+        ],
+        "15": [
+          240,
+          240
+        ],
+        "16": [
+          226,
+          226
+        ],
+        "17": [
+          220,
+          220
+        ],
+        "18": [
+          242,
+          242
+        ],
+        "19": [
+          192,
+          192
+        ],
+        "20": [
+          192,
+          192
+        ],
+        "21": [
+          288,
+          288
+        ],
+        "22": [
+          226,
+          226
+        ],
+        "23": [
+          220,
+          220
+        ],
+        "24": [
+          210,
+          210
+        ],
+        "25": [
+          210,
+          210
+        ],
+        "26": [
+          240,
+          240
+        ],
+        "27": [
+          216,
+          216
+        ],
+        "28": [
+          192,
+          192
+        ],
+        "29": [
+          192,
+          192
+        ],
+        "30": [
+          210,
+          210
+        ],
+        "31": [
+          210,
+          210
+        ]
+      }
+    },
+    "test": {
+      "count": 10000,
+      "seed_sequence": [
+        20261118,
+        2,
+        913
+      ],
+      "files": {
+        "images": {
+          "file": "test/images.npy",
+          "shape": [
+            10000,
+            2,
+            128,
+            128
+          ],
+          "dtype": "float16",
+          "sha256": "cc10e4998459a0e46090a18fdceaf0cc2e801112c5a6e82281f237ace8231e10"
+        },
+        "hardware": {
+          "file": "test/hardware.npy",
+          "shape": [
+            10000,
+            8
+          ],
+          "dtype": "float32",
+          "sha256": "c34466286f43423e87712b2c3fa055855711c1ff76ec89337b7f551764421f8e"
+        },
+        "coefficients": {
+          "file": "test/coefficients.npy",
+          "shape": [
+            10000,
+            20
+          ],
+          "dtype": "float32",
+          "sha256": "e59cfcb789585ed77e7a077a32353c5255772eacd7b6fe578324c540fa34489b"
+        },
+        "charges": {
+          "file": "test/charges.npy",
+          "shape": [
+            10000
+          ],
+          "dtype": "int64",
+          "sha256": "c767981d1698f662822a20c0599c333c41efc21c120d4935752253835e2c09f0"
+        },
+        "hardware_id": {
+          "file": "test/hardware_id.npy",
+          "shape": [
+            10000
+          ],
+          "dtype": "int32",
+          "sha256": "b75cedb3379d78d91d61e70a9f97066fdd7f33feae152e82c11a120fe72d19d4"
+        },
+        "sample_id": {
+          "file": "test/sample_id.npy",
+          "shape": [
+            10000
+          ],
+          "dtype": "int64",
+          "sha256": "09b5343f4550a03500b5a19dc9ac743ecd0be0b9c7c4306568c2250024d1846a"
+        },
+        "smooth_ptp": {
+          "file": "test/smooth_ptp.npy",
+          "shape": [
+            10000
+          ],
+          "dtype": "float32",
+          "sha256": "0d766f1d924aff09a46edbaab9f4f0401f6363fa5fff3ba6f05df3859aeb65e8"
+        },
+        "mixture_kind": {
+          "file": "test/mixture_kind.npy",
+          "shape": [
+            10000
+          ],
+          "dtype": "uint8",
+          "sha256": "13364d29c2354066e57203b5458f3f7b8b53b2bbbd00188d8f1c67d937cb70d9"
+        }
+      },
+      "charge_counts": [
+        1429,
+        1429,
+        1429,
+        1429,
+        1428,
+        1428,
+        1428
+      ],
+      "mixture_counts": [
+        0,
+        1962,
+        5477,
+        2561
+      ],
+      "hardware_counts": {
+        "0": 2500,
+        "1": 242,
+        "2": 241,
+        "3": 242,
+        "4": 242,
+        "5": 242,
+        "6": 242,
+        "7": 242,
+        "8": 242,
+        "9": 242,
+        "10": 242,
+        "11": 242,
+        "12": 242,
+        "13": 242,
+        "14": 242,
+        "15": 241,
+        "16": 242,
+        "17": 242,
+        "18": 242,
+        "19": 242,
+        "20": 242,
+        "21": 242,
+        "22": 242,
+        "23": 242,
+        "24": 242,
+        "25": 242,
+        "26": 242,
+        "27": 242,
+        "28": 242,
+        "29": 242,
+        "30": 242,
+        "31": 242
+      },
+      "native_camera_shapes": {
+        "0": [
+          210,
+          210
+        ],
+        "1": [
+          264,
+          264
+        ],
+        "2": [
+          192,
+          192
+        ],
+        "3": [
+          210,
+          210
+        ],
+        "4": [
+          232,
+          232
+        ],
+        "5": [
+          210,
+          210
+        ],
+        "6": [
+          264,
+          264
+        ],
+        "7": [
+          210,
+          210
+        ],
+        "8": [
+          240,
+          240
+        ],
+        "9": [
+          200,
+          200
+        ],
+        "10": [
+          252,
+          252
+        ],
+        "11": [
+          192,
+          192
+        ],
+        "12": [
+          240,
+          240
+        ],
+        "13": [
+          232,
+          232
+        ],
+        "14": [
+          200,
+          200
+        ],
+        "15": [
+          240,
+          240
+        ],
+        "16": [
+          226,
+          226
+        ],
+        "17": [
+          220,
+          220
+        ],
+        "18": [
+          242,
+          242
+        ],
+        "19": [
+          192,
+          192
+        ],
+        "20": [
+          192,
+          192
+        ],
+        "21": [
+          288,
+          288
+        ],
+        "22": [
+          226,
+          226
+        ],
+        "23": [
+          220,
+          220
+        ],
+        "24": [
+          210,
+          210
+        ],
+        "25": [
+          210,
+          210
+        ],
+        "26": [
+          240,
+          240
+        ],
+        "27": [
+          216,
+          216
+        ],
+        "28": [
+          192,
+          192
+        ],
+        "29": [
+          192,
+          192
+        ],
+        "30": [
+          210,
+          210
+        ],
+        "31": [
+          210,
+          210
+        ]
+      }
+    },
+    "ood_interpolation": {
+      "count": 2000,
+      "seed_sequence": [
+        20261118,
+        3,
+        913
+      ],
+      "files": {
+        "images": {
+          "file": "ood_interpolation/images.npy",
+          "shape": [
+            2000,
+            2,
+            128,
+            128
+          ],
+          "dtype": "float16",
+          "sha256": "71e9679a4075fe641f912f2f8b9b49ee28aafd411ec4b65db753f35122751121"
+        },
+        "hardware": {
+          "file": "ood_interpolation/hardware.npy",
+          "shape": [
+            2000,
+            8
+          ],
+          "dtype": "float32",
+          "sha256": "2c6328053875d34323ed93ba9a88105b47091a97c0c87670c12fab12504d0217"
+        },
+        "coefficients": {
+          "file": "ood_interpolation/coefficients.npy",
+          "shape": [
+            2000,
+            20
+          ],
+          "dtype": "float32",
+          "sha256": "f470fd62021c0ae86d426f11ba59100eaac2a1841077319380c3b710a0bb669e"
+        },
+        "charges": {
+          "file": "ood_interpolation/charges.npy",
+          "shape": [
+            2000
+          ],
+          "dtype": "int64",
+          "sha256": "a690319d999bff738e7ac70c0f09a534239c15ed9af21592eda3199e37247729"
+        },
+        "hardware_id": {
+          "file": "ood_interpolation/hardware_id.npy",
+          "shape": [
+            2000
+          ],
+          "dtype": "int32",
+          "sha256": "d19c711e697a5b20940d86452175d0f148c54482afb67df5139aaae729c81fa8"
+        },
+        "sample_id": {
+          "file": "ood_interpolation/sample_id.npy",
+          "shape": [
+            2000
+          ],
+          "dtype": "int64",
+          "sha256": "92cff9554b55aad47d21dfe8158f3944e7f27f197498999683f3db64089c32b5"
+        },
+        "smooth_ptp": {
+          "file": "ood_interpolation/smooth_ptp.npy",
+          "shape": [
+            2000
+          ],
+          "dtype": "float32",
+          "sha256": "29db0f1ef163d26e49ed12dec8ee0242b9a2968cb30fd8f07e5bf1cd10de252a"
+        },
+        "mixture_kind": {
+          "file": "ood_interpolation/mixture_kind.npy",
+          "shape": [
+            2000
+          ],
+          "dtype": "uint8",
+          "sha256": "97b3ebc6ea0b1f342d4670df31a10eb0a85956cab805809bf4374a1bbccf4329"
+        }
+      },
+      "charge_counts": [
+        286,
+        286,
+        286,
+        286,
+        286,
+        285,
+        285
+      ],
+      "mixture_counts": [
+        222,
+        300,
+        1017,
+        461
+      ],
+      "hardware_counts": {
+        "100": 250,
+        "101": 250,
+        "102": 250,
+        "103": 250,
+        "104": 250,
+        "105": 250,
+        "106": 250,
+        "107": 250
+      },
+      "native_camera_shapes": {
+        "100": [
+          210,
+          210
+        ],
+        "101": [
+          210,
+          210
+        ],
+        "102": [
+          270,
+          270
+        ],
+        "103": [
+          246,
+          246
+        ],
+        "104": [
+          256,
+          256
+        ],
+        "105": [
+          192,
+          192
+        ],
+        "106": [
+          270,
+          270
+        ],
+        "107": [
+          198,
+          198
+        ]
+      }
+    },
+    "ood_extrapolation": {
+      "count": 2000,
+      "seed_sequence": [
+        20261118,
+        4,
+        913
+      ],
+      "files": {
+        "images": {
+          "file": "ood_extrapolation/images.npy",
+          "shape": [
+            2000,
+            2,
+            128,
+            128
+          ],
+          "dtype": "float16",
+          "sha256": "3995b9227252c51142bbb27e31fa2df331b3f0c0e36209b05ce135949478490a"
+        },
+        "hardware": {
+          "file": "ood_extrapolation/hardware.npy",
+          "shape": [
+            2000,
+            8
+          ],
+          "dtype": "float32",
+          "sha256": "693b501fb9e6a65f4451ec749cb9c6e393dc493ff71bace44c722f472f1582d0"
+        },
+        "coefficients": {
+          "file": "ood_extrapolation/coefficients.npy",
+          "shape": [
+            2000,
+            20
+          ],
+          "dtype": "float32",
+          "sha256": "567894372f2f07d4cb2cb7a9db6c1229554ba692079008ea74bf40bd31f2b5f1"
+        },
+        "charges": {
+          "file": "ood_extrapolation/charges.npy",
+          "shape": [
+            2000
+          ],
+          "dtype": "int64",
+          "sha256": "517bbab8ce069959a81d7d350b3d809c834badd10812a4549a445f8f9825bdb9"
+        },
+        "hardware_id": {
+          "file": "ood_extrapolation/hardware_id.npy",
+          "shape": [
+            2000
+          ],
+          "dtype": "int32",
+          "sha256": "d889a43ab26b830be140971223ed2e2576526c30d135010cba4f1daf595ba6d4"
+        },
+        "sample_id": {
+          "file": "ood_extrapolation/sample_id.npy",
+          "shape": [
+            2000
+          ],
+          "dtype": "int64",
+          "sha256": "515a2ea4cfbf815d43891eea3be8df1542487091225c3a367150a3d57626b03b"
+        },
+        "smooth_ptp": {
+          "file": "ood_extrapolation/smooth_ptp.npy",
+          "shape": [
+            2000
+          ],
+          "dtype": "float32",
+          "sha256": "be116bfe91b26e79385b6332b3a58fd12162b5caf7c8f6ffec9bbec519862f80"
+        },
+        "mixture_kind": {
+          "file": "ood_extrapolation/mixture_kind.npy",
+          "shape": [
+            2000
+          ],
+          "dtype": "uint8",
+          "sha256": "ea8621ea3661ba9131d845061e7cfd9dbe252b0aa633375651d87819565345d6"
+        }
+      },
+      "charge_counts": [
+        286,
+        286,
+        286,
+        286,
+        286,
+        285,
+        285
+      ],
+      "mixture_counts": [
+        209,
+        302,
+        1014,
+        475
+      ],
+      "hardware_counts": {
+        "200": 250,
+        "201": 250,
+        "202": 250,
+        "203": 250,
+        "204": 250,
+        "205": 250,
+        "206": 250,
+        "207": 250
+      },
+      "native_camera_shapes": {
+        "200": [
+          192,
+          192
+        ],
+        "201": [
+          294,
+          294
+        ],
+        "202": [
+          232,
+          232
+        ],
+        "203": [
+          192,
+          192
+        ],
+        "204": [
+          200,
+          200
+        ],
+        "205": [
+          192,
+          192
+        ],
+        "206": [
+          210,
+          210
+        ],
+        "207": [
+          192,
+          192
+        ]
+      }
+    }
+  },
+  "dataset_sha256": "8cd35733afed4c31e3e9c6dc005ada1da165f4505976ee276319b72cd570d326",
+  "elapsed_seconds": 28.31244379997952
+}
