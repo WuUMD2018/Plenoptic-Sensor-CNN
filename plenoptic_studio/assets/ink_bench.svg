@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="300" viewBox="0 0 1500 300" role="img" aria-labelledby="title desc">
+ <title id="title">Plenoptic optical bench, drawn in ink</title>
+ <desc id="desc">A Gaussian input beam crosses an objective, a shared focus, a square microlens array and a camera. Monochrome illustration, not to scale.</desc>
+ <defs>
+  <linearGradient id="wash" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#242424" stop-opacity=".02"/><stop offset=".5" stop-color="#242424" stop-opacity=".12"/><stop offset="1" stop-color="#242424" stop-opacity=".02"/></linearGradient>
+  <linearGradient id="glass" x1="0" x2="1"><stop stop-color="#292929" stop-opacity=".14"/><stop offset=".4" stop-color="#e3e3e3" stop-opacity=".2"/><stop offset=".9" stop-color="#292929" stop-opacity=".08"/></linearGradient>
+ </defs>
+ <!-- Quiet wash and slightly irregular pen lines give the schematic a drawn quality. -->
+ <path d="M76 103 Q173 98 297 103 L696 136 L1000 100 L1246 114 L1246 161 L1000 179 L696 136 L297 176 Q170 179 76 174Z" fill="url(#wash)"/>
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M63 241 Q414 238 755 241 T1432 241" stroke="#272727" stroke-width="2.6"/>
+  <path d="M86 245 Q480 243 805 245 T1392 244" stroke="#858585" stroke-width=".8"/>
+  <path d="M89 255H1390" stroke="#b1b1b1" stroke-width="1"/>
+  <g stroke="#9c9c9c" stroke-width="1.1">
+   <path d="M151 242l-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12m65-12-9 12"/>
+  </g>
+  <g stroke="#383838" stroke-width="1.8">
+   <path d="M77 104 Q185 101 298 104 L696 136 L1000 102 L1243 115"/>
+   <path d="M77 137 Q186 135 298 137 L696 136 L1000 138 L1243 138"/>
+   <path d="M77 174 Q186 176 298 174 L696 136 L1000 176 L1243 161"/>
+  </g>
+  <g stroke="#828282" stroke-width=".9">
+   <path d="M79 117H298L696 136L1000 119L1243 126"/>
+   <path d="M79 159H298L696 136L1000 158L1243 149"/>
+  </g>
+  <path d="M696 78V190" stroke="#7a7a7a" stroke-width="1" stroke-dasharray="3 7"/>
+  <path d="M681 136h30m-15-15v30" stroke="#363636" stroke-width="1.3"/>
+ </g>
+ <!-- Objective: overlapping contour strokes and sparse crosshatching. -->
+ <ellipse cx="298" cy="137" rx="31" ry="79" fill="#eeeeee" stroke="#242424" stroke-width="2.4"/>
+ <ellipse cx="300" cy="136" rx="25" ry="73" fill="none" stroke="#8a8a8a" stroke-width=".9"/>
+ <ellipse cx="298" cy="137" rx="19" ry="64" fill="url(#glass)" stroke="#555555" stroke-width="1.2"/>
+ <path d="M293 77Q273 137 294 199M306 78Q327 137 307 199" fill="none" stroke="#a0a0a0" stroke-width="1"/>
+ <path d="M291 217v18h-28l-9 6h87l-10-6h-26v-18" fill="#e4e4e4" stroke="#363636" stroke-width="1.5"/>
+ <path d="M285 226h22m-18 5h18" stroke="#8b8b8b"/>
+ <!-- Square MLA in a thin mount. -->
+ <path d="M977 66l46 11v121l-46-11Z" fill="#e8e8e8" stroke="#292929" stroke-width="2.2"/>
+ <path d="M985 83l29 7v90l-29-7Z" fill="#f2f2f2" stroke="#595959" stroke-width="1.1"/>
+ <g stroke="#666666" stroke-width=".9"><path d="M995 86v89m10-87v89m-20-78 29 7m-29 8 29 7m-29 8 29 7m-29 8 29 7m-29 8 29 7"/></g>
+ <path d="M993 192v43h-26l-9 6h89l-11-6h-29v-39" fill="#e4e4e4" stroke="#363636" stroke-width="1.5"/>
+ <g fill="#4a4a4a"><circle cx="982" cy="75" r="2"/><circle cx="1018" cy="84" r="2"/><circle cx="982" cy="180" r="2"/><circle cx="1018" cy="190" r="2"/></g>
+ <!-- Camera body, hatched edge and pixel plane. -->
+ <path d="M1235 80l69-13 61 20v104l-61 18-69-20Z" fill="#ededed" stroke="#262626" stroke-width="2.2"/>
+ <path d="M1235 80l69 19v110m0-110 61-12" fill="none" stroke="#4a4a4a" stroke-width="1.3"/>
+ <path d="M1244 100l42 12v66l-42-12Z" fill="#a5a5a5" stroke="#363636" stroke-width="1.4"/>
+ <g stroke="#e4e4e4" stroke-width="1"><path d="M1258 104v66m14-62v66m-28-60 42 12m-42 4 42 12m-42 4 42 12"/></g>
+ <path d="M1257 195v40h-27l-10 6h93l-12-6h-29v-36" fill="#e4e4e4" stroke="#363636" stroke-width="1.5"/>
+ <g stroke="#7b7b7b" stroke-width="1.2"><path d="M1316 111l37-11m-37 21 37-11m-37 21 37-11m-37 21 37-11m-37 21 37-11m-37 21 37-11"/></g>
+ <circle cx="1338" cy="179" r="3" fill="#414141"/>
+ <g fill="#454545" font-family="DejaVu Sans,Arial,sans-serif" text-anchor="middle" font-size="19" letter-spacing="1.5">
+  <text x="150" y="69">INPUT BEAM</text><text x="298" y="36">OBJECTIVE</text><text x="696" y="55">SHARED FOCUS</text><text x="1000" y="36">SQUARE MLA</text><text x="1300" y="39">CAMERA</text>
+ </g>
+ <g fill="none" stroke="#7c7c7c" stroke-width="1"><path d="M345 214h593m-593-5v10m593-10v10m104-5h171m-171-5v10m171-10v10"/></g>
+ <g fill="#656565" font-family="DejaVu Serif,Georgia,serif" font-size="18" text-anchor="middle"><text x="641" y="208">f objective + f MLA</text><text x="1127" y="208">f MLA</text></g>
+ <text x="1430" y="285" text-anchor="end" fill="#777777" font-family="DejaVu Sans,Arial,sans-serif" font-size="14">Shared-focus optics · illustration, not to scale</text>
+</svg>

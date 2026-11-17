@@ -1,0 +1,25 @@
+test_export_uses_successful_result_settings_after_input_edits (test_gui.GuiInteractionTests.test_export_uses_successful_result_settings_after_input_edits) ... ok
+test_invalid_zero_and_requested_f_number_warning (test_gui.GuiInteractionTests.test_invalid_zero_and_requested_f_number_warning) ... ok
+test_mode_preview_and_piston_behavior (test_gui.GuiInteractionTests.test_mode_preview_and_piston_behavior) ... ok
+test_slider_anchor_and_explicit_same_value_entry (test_gui.GuiInteractionTests.test_slider_anchor_and_explicit_same_value_entry) ... ok
+test_validation_does_not_replace_single_tab (test_gui.GuiInteractionTests.test_validation_does_not_replace_single_tab) ... ok
+test_worker_delivers_result_without_blocking_the_gui (test_gui.GuiInteractionTests.test_worker_delivers_result_without_blocking_the_gui) ... ok
+test_both_validation_routes_use_cnn_and_preserve_callback_indices (test_gui_cnn.CnnGuiTests.test_both_validation_routes_use_cnn_and_preserve_callback_indices) ... ok
+test_cnn_worker_locks_model_and_saves_original_snapshot (test_gui_cnn.CnnGuiTests.test_cnn_worker_locks_model_and_saves_original_snapshot) ... ok
+test_default_requires_checkpoint_and_reference_is_explicit (test_gui_cnn.CnnGuiTests.test_default_requires_checkpoint_and_reference_is_explicit) ... ok
+test_prediction_uses_image_and_physical_eight_only (test_gui_cnn.CnnGuiTests.test_prediction_uses_image_and_physical_eight_only) ... ok
+test_safe_checkpoint_load_and_physical_domain_status (test_gui_cnn.CnnGuiTests.test_safe_checkpoint_load_and_physical_domain_status) ... ok
+test_unseen_hardware_combination_warns_inside_individual_bounds (test_gui_cnn.CnnGuiTests.test_unseen_hardware_combination_warns_inside_individual_bounds) ... ok
+test_cancel_keeps_completed_rows_and_restart_clears_only_active_kind (test_gui_validation_sweeps.ValidationSweepGuiTests.test_cancel_keeps_completed_rows_and_restart_clears_only_active_kind) ... ok
+test_kind_switch_keeps_snapshots_and_pending_row_clears_display (test_gui_validation_sweeps.ValidationSweepGuiTests.test_kind_switch_keeps_snapshots_and_pending_row_clears_display) ... ok
+test_partial_vortex_export_has_all_actual_snapshots_and_distinct_names (test_gui_validation_sweeps.ValidationSweepGuiTests.test_partial_vortex_export_has_all_actual_snapshots_and_distinct_names) ... ok
+test_vortex_worker_routes_six_results_and_locks_selector (test_gui_validation_sweeps.ValidationSweepGuiTests.test_vortex_worker_routes_six_results_and_locks_selector) ... ok
+test_charge_slider_is_integer_absolute_and_resets (test_gui_vortex.VortexGuiTests.test_charge_slider_is_integer_absolute_and_resets) ... ok
+test_composer_clear_retains_vortex (test_gui_vortex.VortexGuiTests.test_composer_clear_retains_vortex) ... ok
+test_worker_snapshots_and_locks_charge (test_gui_vortex.VortexGuiTests.test_worker_snapshots_and_locks_charge) ... ok
+test_wrapped_display_and_exports_preserve_completed_charge (test_gui_vortex.VortexGuiTests.test_wrapped_display_and_exports_preserve_completed_charge) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 6.839s
+
+OK

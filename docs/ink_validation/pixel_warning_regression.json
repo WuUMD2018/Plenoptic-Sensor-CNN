@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "case_count": 2,
+  "cases": [
+    {
+      "case_id": "r2026111911-001916",
+      "input_charge": 5,
+      "recovered_charge": 5,
+      "charge_match": true,
+      "circular_rmse_rad": 0.2978122224769767,
+      "charge_probability": 0.9997687935829163,
+      "image_fit_error": 0.12498645164807842,
+      "warnings": [
+        "Hardware combination was not included in training; in-range values do not guarantee accuracy.",
+        "CNN predicted phase does not closely reproduce the observed camera image; inspect the image fit and training domain."
+      ],
+      "functional_pass": true,
+      "camera_pixel_um": 5.45,
+      "charge_matches_previous_gui": true,
+      "rmse_difference_from_previous_gui": 0.0,
+      "image_fit_difference_from_previous_gui": 2.7755575615628914e-17,
+      "warning_strings_identical_to_previous_gui": true
+    },
+    {
+      "case_id": "r2026111911-001976",
+      "input_charge": 5,
+      "recovered_charge": 4,
+      "charge_match": false,
+      "circular_rmse_rad": 1.8406532787303784,
+      "charge_probability": 0.9999946355819702,
+      "image_fit_error": 0.5273124347025967,
+      "warnings": [
+        "Hardware combination was not included in training; in-range values do not guarantee accuracy.",
+        "Topological-charge mismatch: generated q=5, CNN inferred q=4.",
+        "CNN predicted phase does not closely reproduce the observed camera image; inspect the image fit and training domain."
+      ],
+      "functional_pass": true,
+      "camera_pixel_um": 5.7,
+      "charge_matches_previous_gui": true,
+      "rmse_difference_from_previous_gui": 0.0,
+      "image_fit_difference_from_previous_gui": -1.1102230246251565e-16,
+      "warning_strings_identical_to_previous_gui": true
+    }
+  ],
+  "note": "These are known failure/control cases replayed unchanged to verify warnings and numerical behavior survive the restyle; not new performance evidence."
+}

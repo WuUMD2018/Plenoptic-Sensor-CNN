@@ -1,3 +1,5 @@
+![Plenoptic Studio CNN — Ink edition](docs/ink_header.svg)
+
 # Plenoptic Sensor CNN
 
 **Plenoptic Studio CNN** reconstructs a Gaussian beam's vortex charge and Zernike phase from a plenoptic camera image using a trained deep convolutional network. It retains the desktop laboratory, optical controls, phase composer, and six-charge/21-mode validation workflows from [Plenoptic Studio](https://github.com/WuUMD2018/Plenoptic-Sensor-in-Python).
@@ -6,7 +8,15 @@ The CNN receives camera intensity and eight physical calibration values. Separat
 
 The trained checkpoint and all Python code for simulation, GPU data generation, architecture search, training, evaluation, benchmarks, GUI, and tests are included. Large generated datasets are reproducible from seeds and manifests rather than stored in Git.
 
-![Trained CNN in the desktop laboratory](docs/cnn_validation/gui_cnn.png)
+## Ink edition · v1.1
+
+The control interface now uses paper-gray panels, black typography, charcoal buttons and a hand-drawn monochrome optical header. Sliders, fields, tables, dialogs, selection states and warnings use black-to-gray tones. Scientific plots retain their original colors, backgrounds, labels and scales.
+
+This is a presentation update. The trained CNN, checkpoint and reconstruction methods are unchanged. See the [ink style and verification notes](docs/INK_STYLE.md).
+
+![Ink controls with the original scientific plots](docs/ink_validation/gui_ink.png)
+
+![Six-charge validation in the Ink edition](docs/ink_validation/gui_vortex.png)
 
 ## Run the GUI
 
@@ -44,6 +54,9 @@ flowchart LR
     R --> Q[Seven charge logits]
     Z --> W[Wavefront synthesis]
     Q --> W
+    classDef ink fill:#f8f8f8,stroke:#333333,color:#171717;
+    class I,P,H,M,C,F,R,Z,Q,W ink;
+    linkStyle default stroke:#777777;
 ```
 
 The residual network uses stages with **24, 48, 96 and 128 channels**, residual blocks, group normalization, SiLU activations, spatial pooling and dense hidden layers. A hardware MLP produces feature-wise scale/offset parameters (FiLM) and feeds the output head. Inputs are objective diameter/focal length, MLA pitch/focal length, beam diameter, pixel size, wavelength and spectral FWHM. Physical units are normalized internally; charge and requested phase P–V are excluded.
@@ -155,7 +168,9 @@ CPU generation/training works with `--device cpu`; omit `--preload` to stream me
 
 ## Verification
 
-**78 automated tests passed**, covering propagation, phase metrics, image-only inference, hardware conditioning, dataset guards, conventional cost counting and GUI behavior. The trained checkpoint also completed **28 real Qt GUI worker cases** (custom charge 4, all six vortex charges, and all 21 Noll modes), with 28/28 correct charges and verified CSV/PDF/NPZ/JSON exports. These synthetic checks use the default training hardware. See [actual GUI renders and export evidence](docs/cnn_validation/README.md), [test log](docs/cnn_validation/automated_tests.txt), and [recorded environment](docs/cnn_validation/tested_environment.txt).
+The **v1.1 Ink interface passed 20 GUI regression tests** and a fresh **28-case Qt worker/export run**, covering a custom charge-4 mixture, all six vortex charges and all 21 Noll modes. Seven scientific canvases matched the previous edition **pixel for pixel** at fixed sizes; the CNN code, optical model and checkpoint retained identical SHA-256 hashes. See [current Ink screenshots and verification](docs/INK_STYLE.md).
+
+The original numerical release passed **78 automated tests** covering propagation, phase metrics, image-only inference, hardware conditioning, dataset guards, conventional cost counting and GUI behavior. Its [model and GUI evidence](docs/cnn_validation/README.md), [test log](docs/cnn_validation/automated_tests.txt), and [recorded environment](docs/cnn_validation/tested_environment.txt) are retained as historical results. Default-geometry validation is a synthetic consistency check, not an experimental accuracy claim.
 
 ```sh
 python -m plenoptic_studio.cnn.gui_verify --output cnn_gui_verification

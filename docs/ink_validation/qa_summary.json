@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "verified_utc": "2026-11-17T04:08:15.170898+00:00",
+  "release_version": "1.1.0",
+  "gui_unit_tests_passed": 20,
+  "gui_worker_export_cases_passed": 28,
+  "known_failure_control_replays_passed": 2,
+  "scientific_figures_pixel_identical": 7,
+  "protected_backend_files_byte_identical": 13,
+  "simulation_worker_ast_identical": true,
+  "chromatic_pixels_outside_scientific_plots": {
+    "controls_initial_full": 0,
+    "composer_ink": 0,
+    "gaussian_preview_ink": 0,
+    "validation_dropdown_ink": 0,
+    "backend_dropdown_ink": 0,
+    "missing_checkpoint_dialog_ink": 0,
+    "missing_checkpoint_window_ink": 0
+  },
+  "capture_renderer": "Qt offscreen",
+  "scope": "Presentation-only release. Original camera/phase/intensity colormaps and trained CNN checkpoint remain unchanged.",
+  "visual_review": "Full/compact views, validation table, composer, Gaussian preview, combo popups, missing-checkpoint dialog and bad-reconstruction warning were opened and inspected.",
+  "screenshot_files": [
+    "backend_dropdown_ink.png",
+    "composer_ink.png",
+    "controls_initial_full.png",
+    "gaussian_preview_ink.png",
+    "gui_bad_reconstruction.png",
+    "gui_compact.png",
+    "gui_ink.png",
+    "gui_vortex.png",
+    "gui_vortex_compact.png",
+    "gui_zernike.png",
+    "missing_checkpoint_dialog_ink.png",
+    "missing_checkpoint_window_ink.png",
+    "validation_dropdown_ink.png"
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "status": "passed",
+  "before_repository": "C:\\Users\\wuche\\Documents\\Codex\\2026-11-16\\i-have-created-a-github-repository-2\\work\\cnn-random-audit",
+  "after_repository": "C:\\Users\\wuche\\Documents\\Codex\\2026-11-16\\i-have-created-a-github-repository-2\\work\\cnn-ink-development",
+  "figure_count": 7,
+  "figures": {
+    "sensor_empty": {
+      "identical": true,
+      "before_rgba_sha256": "d2301cdf0c646b5123f9a0bca4ae82a55dcdbd48126439da69fe7bc265b94d62",
+      "after_rgba_sha256": "d2301cdf0c646b5123f9a0bca4ae82a55dcdbd48126439da69fe7bc265b94d62",
+      "shape": [
+        600,
+        900,
+        4
+      ],
+      "differing_channels": 0,
+      "maximum_channel_difference": 0
+    },
+    "sensor_q0": {
+      "identical": true,
+      "before_rgba_sha256": "d291981b864933a77248d490d500f4b6e5a173386b55784cf53f039113d6fe3a",
+      "after_rgba_sha256": "d291981b864933a77248d490d500f4b6e5a173386b55784cf53f039113d6fe3a",
+      "shape": [
+        600,
+        900,
+        4
+      ],
+      "differing_channels": 0,
+      "maximum_channel_difference": 0
+    },
+    "composer_q0": {
+      "identical": true,
+      "before_rgba_sha256": "346456968534fee8d02060ececbba7a7e99a72ed94e62f3acf0df294ba2292cd",
+      "after_rgba_sha256": "346456968534fee8d02060ececbba7a7e99a72ed94e62f3acf0df294ba2292cd",
+      "shape": [
+        560,
+        560,
+        4
+      ],
+      "differing_channels": 0,
+      "maximum_channel_difference": 0
+    },
+    "sensor_q3": {
+      "identical": true,
+      "before_rgba_sha256": "762d53e70097f2123667d65b1e7abb2cb8b8611cc1c0bb563aa37a1c17797ccd",
+      "after_rgba_sha256": "762d53e70097f2123667d65b1e7abb2cb8b8611cc1c0bb563aa37a1c17797ccd",
+      "shape": [
+        600,
+        900,
+        4
+      ],
+      "differing_channels": 0,
+      "maximum_channel_difference": 0
+    },
+    "composer_placeholder": {
+      "identical": true,
+      "before_rgba_sha256": "32deb1b101e66104b201392b944e4a87c42f07738a63cec883042c443f1e597b",
+      "after_rgba_sha256": "32deb1b101e66104b201392b944e4a87c42f07738a63cec883042c443f1e597b",
+      "shape": [
+        560,
+        560,
+        4
+      ],
+      "differing_channels": 0,
+      "maximum_channel_difference": 0
+    },
+    "composer_q3": {
+      "identical": true,
+      "before_rgba_sha256": "86388b0cc1127a91d4fcea8b3e7dccce7e52adc1e27ec941f3c3c2f7b198a5ba",
+      "after_rgba_sha256": "86388b0cc1127a91d4fcea8b3e7dccce7e52adc1e27ec941f3c3c2f7b198a5ba",
+      "shape": [
+        560,
+        560,
+        4
+      ],
+      "differing_channels": 0,
+      "maximum_channel_difference": 0
+    },
+    "gaussian_beam": {
+      "identical": true,
+      "before_rgba_sha256": "d017e8cee275919326fc534589aa3aa31cdfc120b3e4b4bd3a14a239fb521e9c",
+      "after_rgba_sha256": "d017e8cee275919326fc534589aa3aa31cdfc120b3e4b4bd3a14a239fb521e9c",
+      "shape": [
+        400,
+        820,
+        4
+      ],
+      "differing_channels": 0,
+      "maximum_channel_difference": 0
+    }
+  },
+  "protected_file_count": 13,
+  "protected_files": {
+    "plenoptic_studio/cnn/__init__.py": {
+      "identical": true,
+      "sha256": "246b07284c558ff06b68341b086f8d9fce055da258558ad42afc0b291c74c6a0"
+    },
+    "plenoptic_studio/cnn/benchmark.py": {
+      "identical": true,
+      "sha256": "2bd93f2a93996f4deedcf6afa29e3a57fde785207643256f7353281df090f3a1"
+    },
+    "plenoptic_studio/cnn/checkpoints/default.json": {
+      "identical": true,
+      "sha256": "38293ffeda7f40ee81be2c13fbf54fae0469f812082ebcf9262f951e3ca653ce"
+    },
+    "plenoptic_studio/cnn/checkpoints/default.pt": {
+      "identical": true,
+      "sha256": "86f7b5647544655dbabbea326db07635dcf94a85b7b02c1374f80c940453dd48"
+    },
+    "plenoptic_studio/cnn/data.py": {
+      "identical": true,
+      "sha256": "3b82ba16af74fa24a9fb4b4250d69aa46dfc6d3ae432e5c1c9aef94b8f0ffabf"
+    },
+    "plenoptic_studio/cnn/forward.py": {
+      "identical": true,
+      "sha256": "67bae9ee9640a727a2f1eefa9b08b95ff2f33b9aa3c709cae11f6ffa76ac9224"
+    },
+    "plenoptic_studio/cnn/gui_verify.py": {
+      "identical": true,
+      "sha256": "f1499c99679bf832a1b1d04d288b84ebdc2140404e02296b2611dc6f0fd70e81"
+    },
+    "plenoptic_studio/cnn/inference.py": {
+      "identical": true,
+      "sha256": "ec815ad978f0d70d0b19b7d95d934502b81d189ba25dd992a6b7b262d116506f"
+    },
+    "plenoptic_studio/cnn/model.py": {
+      "identical": true,
+      "sha256": "868b5875778617253e94cd59ff04e0c45c8975e15cce4382374dbb74040cbfe0"
+    },
+    "plenoptic_studio/cnn/report.py": {
+      "identical": true,
+      "sha256": "87e16e0530e67b8936c9c31ad3aa074e58e71623a3ed74d4065fc77013e23e0a"
+    },
+    "plenoptic_studio/cnn/robustness.py": {
+      "identical": true,
+      "sha256": "8e4740cde51bb902db58b1910753ac4b6320ecffb211cc6948bf926d554f6455"
+    },
+    "plenoptic_studio/cnn/train.py": {
+      "identical": true,
+      "sha256": "fa9541c15d93c3f93159602c00fdf5a782cc379d46b92322db098c48fd76f0dd"
+    },
+    "plenoptic_studio/optics.py": {
+      "identical": true,
+      "sha256": "58616c5f97af0b5c83ae66fd22ead7603349bae09c6c63c5172c26861419f147"
+    }
+  },
+  "scientific_arrays_identical": {
+    "phase_q0": true,
+    "image_q0": true,
+    "reconstructed_q0": true,
+    "phase_q3": true,
+    "image_q3": true,
+    "reconstructed_q3": true
+  },
+  "simulation_worker_ast_identical": true,
+  "scope": "Seven fixed-size scientific Matplotlib canvases; styles around the plots intentionally change. All CNN subtree files including checkpoint and optical backend are byte-identical."
+}

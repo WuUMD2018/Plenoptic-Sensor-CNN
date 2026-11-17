@@ -1,0 +1,97 @@
+{
+  "renderer": "Actual Qt offscreen widgets; not screenshots of the desktop",
+  "captures": {
+    "controls_initial_full": {
+      "file": "controls_initial_full.png",
+      "width": 1480,
+      "height": 1040,
+      "scientific_plot_rectangles_excluded": [
+        [
+          384,
+          344,
+          1067,
+          597
+        ]
+      ],
+      "chromatic_pixels_outside_scientific_plots": 0,
+      "checked_nonplot_pixels": 902201
+    },
+    "composer_ink": {
+      "file": "composer_ink.png",
+      "width": 1120,
+      "height": 820,
+      "scientific_plot_rectangles_excluded": [
+        [
+          522,
+          125,
+          565,
+          535
+        ]
+      ],
+      "chromatic_pixels_outside_scientific_plots": 0,
+      "checked_nonplot_pixels": 616125
+    },
+    "gaussian_preview_ink": {
+      "file": "gaussian_preview_ink.png",
+      "width": 880,
+      "height": 540,
+      "scientific_plot_rectangles_excluded": [
+        [
+          18,
+          89,
+          844,
+          393
+        ]
+      ],
+      "chromatic_pixels_outside_scientific_plots": 0,
+      "checked_nonplot_pixels": 143508
+    },
+    "validation_dropdown_ink": {
+      "file": "validation_dropdown_ink.png",
+      "width": 315,
+      "height": 56,
+      "scientific_plot_rectangles_excluded": [],
+      "chromatic_pixels_outside_scientific_plots": 0,
+      "checked_nonplot_pixels": 17640
+    },
+    "backend_dropdown_ink": {
+      "file": "backend_dropdown_ink.png",
+      "width": 236,
+      "height": 56,
+      "scientific_plot_rectangles_excluded": [],
+      "chromatic_pixels_outside_scientific_plots": 0,
+      "checked_nonplot_pixels": 13216
+    },
+    "missing_checkpoint_dialog_ink": {
+      "file": "missing_checkpoint_dialog_ink.png",
+      "width": 404,
+      "height": 138,
+      "scientific_plot_rectangles_excluded": [],
+      "chromatic_pixels_outside_scientific_plots": 0,
+      "checked_nonplot_pixels": 55752
+    },
+    "missing_checkpoint_window_ink": {
+      "file": "missing_checkpoint_window_ink.png",
+      "width": 1480,
+      "height": 1040,
+      "scientific_plot_rectangles_excluded": [
+        [
+          384,
+          344,
+          1067,
+          597
+        ]
+      ],
+      "chromatic_pixels_outside_scientific_plots": 0,
+      "checked_nonplot_pixels": 902201
+    }
+  },
+  "checks": {
+    "validation_popup_visible": true,
+    "backend_popup_visible": true,
+    "missing_checkpoint_dialog_title": "CNN checkpoint could not load",
+    "missing_checkpoint_dialog_message": "CNN checkpoint not found: C:\\Users\\wuche\\Documents\\Codex\\2026-11-16\\i-have-created-a-github-repository-2\\work\\ink-qa\\controls\\missing_checkpoint_for_visual_check.pt. Train a model or load a checkpoint.",
+    "cnn_disabled_after_failed_checkpoint": true
+  },
+  "status": "complete"
+}

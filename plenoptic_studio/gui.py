@@ -30,57 +30,94 @@ MUTED = "#8fa4bf"
 CYAN = "#50dfd0"
 AMBER = "#f3b969"
 
+# Scientific plotting colors above are intentionally independent of the UI.
+UI_BACKGROUND = "#ececec"
+UI_PANEL = "#f8f8f8"
+UI_INK = "#171717"
+UI_MUTED = "#575757"
+UI_BORDER = "#aaaaaa"
+UI_BUTTON = "#252525"
+UI_WARNING_STYLE = "color:#171717; font-size:11px; font-weight:600; border-left:2px solid #252525; padding-left:6px;"
+UI_QUIET_STYLE = "color:#575757; font-size:11px;"
+UI_READY_STYLE = "color:#303030; font-size:11px;"
+
 STYLE = """
-QWidget { color: #e5edf8; font-family: 'DejaVu Sans'; font-size: 12px; }
-QMainWindow, QDialog { background: #090f1c; }
-QFrame#card { background: #101c2e; border: 1px solid #24344b; border-radius: 12px; }
-QFrame#banner { background: #101c2e; border: 1px solid #24344b; border-radius: 14px; }
-QLabel#eyebrow { color: #50dfd0; font-size: 10px; font-weight: 700; letter-spacing: 2px; }
-QLabel#title { color: #f2f6ff; font-size: 29px; font-weight: 700; }
-QLabel#subtitle { color: #9eb2ce; font-size: 12px; }
-QLabel#section { color: #f2f6ff; font-size: 14px; font-weight: 600; }
-QLabel#muted { color: #8fa4bf; font-size: 11px; }
-QLabel#metric { font-size: 23px; font-weight: 650; color: #50dfd0; }
-QLabel#warning { color: #f3b969; background: #29251f; border-radius: 7px; padding: 9px; font-size: 11px; }
-QLabel#okay { color: #77ddbd; background: #142d2f; border-radius: 7px; padding: 9px; font-size: 11px; }
-QDoubleSpinBox, QSpinBox, QComboBox { background: #081321; border: 1px solid #32435b; border-radius: 5px; padding: 5px 6px; selection-background-color: #277e83; }
-QDoubleSpinBox:focus, QComboBox:focus { border: 1px solid #50dfd0; }
-QComboBox QAbstractItemView { background-color: #101c2e; color: #e5edf8; selection-background-color: #24535b; selection-color: #e5edf8; border: 1px solid #374a65; outline: 0; }
+QWidget { color: #171717; font-family: 'DejaVu Sans'; font-size: 12px; }
+QWidget:disabled { color: #777777; }
+QMainWindow, QDialog { background: #ececec; }
+QFrame#card { background: #f8f8f8; border: 1px solid #aaaaaa; border-radius: 6px; }
+QFrame#banner { background: #f8f8f8; border: 1px solid #252525; border-radius: 4px; }
+QLabel#eyebrow { color: #414141; font-size: 10px; font-weight: 700; letter-spacing: 2px; }
+QLabel#title { color: #111111; font-family: 'DejaVu Serif'; font-size: 29px; font-weight: 700; }
+QLabel#subtitle { color: #3f3f3f; font-size: 12px; }
+QLabel#section { color: #171717; font-size: 14px; font-weight: 600; }
+QLabel#muted { color: #575757; font-size: 11px; }
+QLabel#metric { font-size: 23px; font-weight: 650; color: #171717; }
+QLabel#warning { color: #171717; background: #dedede; border: 1px solid #aaaaaa; border-left: 3px solid #252525; border-radius: 4px; padding: 8px; font-size: 11px; font-weight: 600; }
+QLabel#okay { color: #303030; background: #eeeeee; border: 1px solid #bbbbbb; border-radius: 4px; padding: 8px; font-size: 11px; }
+QLineEdit, QDoubleSpinBox, QSpinBox, QComboBox { color: #171717; background: #ffffff; border: 1px solid #aaaaaa; border-radius: 3px; padding: 5px 6px; selection-background-color: #333333; selection-color: #ffffff; }
+QLineEdit:focus, QDoubleSpinBox:focus, QSpinBox:focus, QComboBox:focus { border: 2px solid #252525; padding: 4px 5px; }
+QLineEdit:disabled, QDoubleSpinBox:disabled, QSpinBox:disabled, QComboBox:disabled { color: #777777; background: #e1e1e1; border-color: #c0c0c0; }
+QAbstractSpinBox QLineEdit { background: transparent; border: none; padding: 0; }
+QAbstractSpinBox QLineEdit:focus { border: none; padding: 0; }
+QComboBox QAbstractItemView { background-color: #f8f8f8; color: #171717; selection-background-color: #333333; selection-color: #ffffff; border: 1px solid #777777; outline: 0; }
 QComboBox QAbstractItemView::item { min-height: 24px; padding: 3px 6px; }
 QDoubleSpinBox::up-button, QDoubleSpinBox::down-button, QSpinBox::up-button, QSpinBox::down-button { width: 16px; border: none; }
-QSlider::groove:horizontal { height: 4px; background: #2a3950; border-radius: 2px; }
-QSlider::sub-page:horizontal { background: #3baba8; border-radius: 2px; }
-QSlider::handle:horizontal { background: #6be6da; border: 3px solid #163c47; width: 10px; height: 10px; margin: -6px 0; border-radius: 8px; }
-QPushButton { background: #1c2c43; border: 1px solid #374a65; border-radius: 7px; padding: 9px 12px; font-weight: 600; }
-QPushButton:hover { background: #283d58; border-color: #6b93b9; }
-QPushButton:pressed { background: #0d1e31; }
-QPushButton:disabled { color: #61718a; background: #142035; border-color: #273448; }
-QPushButton#primary { color: #062422; background: #50dfd0; border: none; }
-QPushButton#primary:hover { background: #83eee4; }
-QPushButton#primary:disabled { color: #3d696c; background: #1c4a50; }
-QPushButton#sign { padding: 3px; font-size: 15px; }
-QPushButton#sign:checked { color: #f3b969; background: #3a2922; }
+QSlider::groove:horizontal { height: 4px; background: #cecece; border-radius: 2px; }
+QSlider::sub-page:horizontal { background: #4a4a4a; border-radius: 2px; }
+QSlider::handle:horizontal { background: #252525; border: 3px solid #eeeeee; width: 10px; height: 10px; margin: -6px 0; border-radius: 8px; }
+QSlider::handle:horizontal:hover { background: #111111; border-color: #999999; }
+QSlider::handle:horizontal:focus { background: #ffffff; border-color: #171717; }
+QSlider::handle:horizontal:disabled { background: #a5a5a5; border-color: #dedede; }
+QSlider::sub-page:horizontal:disabled { background: #b0b0b0; }
+QPushButton { color: #ffffff; background: #252525; border: 1px solid #252525; border-radius: 4px; padding: 9px 12px; font-weight: 600; }
+QPushButton:hover { background: #414141; border-color: #414141; }
+QPushButton:pressed { background: #080808; border-color: #080808; }
+QPushButton:focus { border: 2px solid #8c8c8c; padding: 8px 11px; }
+QPushButton:disabled { color: #747474; background: #d8d8d8; border-color: #bbbbbb; }
+QPushButton#primary { color: #ffffff; background: #101010; border: 1px solid #101010; }
+QPushButton#primary:hover { background: #383838; border-color: #383838; }
+QPushButton#primary:pressed { background: #000000; }
+QPushButton#primary:focus { border: 2px solid #8c8c8c; }
+QPushButton#primary:disabled { color: #747474; background: #d8d8d8; border-color: #bbbbbb; }
+QPushButton#sign { color: #252525; background: #ffffff; border-color: #aaaaaa; padding: 3px; font-size: 15px; }
+QPushButton#sign:checked { color: #ffffff; background: #252525; border-color: #252525; }
+QPushButton#sign:hover { border-color: #171717; }
+QPushButton#sign:focus { border: 2px solid #777777; padding: 2px; }
 QCheckBox { spacing: 8px; }
-QCheckBox::indicator { width: 15px; height: 15px; border: 1px solid #58708e; border-radius: 4px; background: #0a1628; }
-QCheckBox::indicator:checked { background: #50dfd0; border: 3px solid #163d47; }
-QTabWidget::pane { border: none; background: #101c2e; }
-QTabBar::tab { color: #91a6c3; background: #101c2e; padding: 10px 16px; border-bottom: 2px solid #24344b; }
-QTabBar::tab:selected { color: #50dfd0; border-bottom: 2px solid #50dfd0; }
-QTabBar::tab:hover { color: #e5edf8; }
+QCheckBox:focus { background: #dedede; border-radius: 3px; }
+QCheckBox::indicator { width: 15px; height: 15px; border: 1px solid #777777; border-radius: 3px; background: #ffffff; }
+QCheckBox::indicator:checked { background: #252525; border: 3px solid #999999; }
+QCheckBox::indicator:disabled { background: #dedede; border-color: #bbbbbb; }
+QTabWidget::pane { border: none; background: #f8f8f8; }
+QTabBar::tab { color: #575757; background: #f8f8f8; padding: 10px 16px; border-bottom: 2px solid #cccccc; }
+QTabBar::tab:selected { color: #171717; border-bottom: 2px solid #171717; }
+QTabBar::tab:hover { color: #000000; background: #e5e5e5; }
+QTabBar::tab:focus { background: #dedede; }
 QScrollArea { background: transparent; border: none; }
 QScrollArea > QWidget > QWidget { background: transparent; }
-QScrollBar:vertical { width: 7px; background: #101b2c; }
-QScrollBar::handle:vertical { background: #3a4d68; border-radius: 3px; min-height: 24px; }
+QScrollBar:vertical { width: 7px; background: #e1e1e1; }
+QScrollBar::handle:vertical { background: #777777; border-radius: 3px; min-height: 24px; }
+QScrollBar::handle:vertical:hover { background: #454545; }
 QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }
-QProgressBar { border: none; background: #21324a; border-radius: 3px; min-height: 5px; max-height: 5px; }
-QProgressBar::chunk { background: #50dfd0; border-radius: 3px; }
-QTableWidget { background: #101c2e; alternate-background-color: #132238; gridline-color: #28394f; border: 1px solid #293d55; selection-background-color: #24535b; }
-QHeaderView::section { background: #18283f; color: #a9bdd5; border: none; border-bottom: 1px solid #334762; padding: 6px; }
-QToolBar { background: #101c2e; border: none; spacing: 4px; }
-QToolButton { background: transparent; border: none; padding: 3px; }
-QToolButton:hover { background: #2b405b; }
-QStatusBar { color: #91a6c3; background: #090f1c; }
-QToolTip { color: #e5edf8; background: #1b3047; border: 1px solid #4d6d8b; padding: 6px; }
+QScrollBar:horizontal { height: 7px; background: #e1e1e1; }
+QScrollBar::handle:horizontal { background: #777777; border-radius: 3px; min-width: 24px; }
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal { width: 0; }
+QProgressBar { border: none; background: #d4d4d4; border-radius: 2px; min-height: 5px; max-height: 5px; }
+QProgressBar::chunk { background: #252525; border-radius: 2px; }
+QAbstractItemView { background: #ffffff; alternate-background-color: #eeeeee; color: #171717; selection-background-color: #333333; selection-color: #ffffff; }
+QTableWidget { background: #f8f8f8; alternate-background-color: #eeeeee; gridline-color: #cccccc; border: 1px solid #aaaaaa; selection-background-color: #333333; selection-color: #ffffff; }
+QHeaderView::section { background: #dedede; color: #303030; border: none; border-bottom: 1px solid #aaaaaa; padding: 6px; }
+QTableCornerButton::section { background: #dedede; border: none; }
+QToolBar { background: #f8f8f8; border: none; spacing: 4px; }
+QToolButton { color: #171717; background: transparent; border: none; padding: 3px; }
+QToolButton:hover, QToolButton:checked { background: #dedede; }
+QToolButton:focus { border: 1px solid #777777; }
+QStatusBar { color: #575757; background: #ececec; }
+QMenu { color: #171717; background: #f8f8f8; border: 1px solid #aaaaaa; }
+QMenu::item:selected { color: #ffffff; background: #333333; }
+QMenu::item:disabled { color: #777777; }
+QToolTip { color: #171717; background: #f8f8f8; border: 1px solid #777777; padding: 6px; }
 """
 
 PARAMETERS = (
@@ -110,15 +147,66 @@ def card():
     return item
 
 
+class InkStyle(QtWidgets.QProxyStyle):
+    """Keep Qt's standard dialog/control icons in the same grayscale palette."""
+
+    def standardIcon(self, standard_icon, option=None, widget=None):
+        source = super().standardIcon(standard_icon, option, widget)
+        result = QtGui.QIcon()
+        for mode in (QtGui.QIcon.Mode.Normal, QtGui.QIcon.Mode.Disabled,
+                     QtGui.QIcon.Mode.Active, QtGui.QIcon.Mode.Selected):
+            for state in (QtGui.QIcon.State.Off, QtGui.QIcon.State.On):
+                sizes = source.availableSizes(mode, state) or [QtCore.QSize(16, 16), QtCore.QSize(32, 32), QtCore.QSize(48, 48)]
+                for size in sizes:
+                    pixmap = source.pixmap(size, mode, state)
+                    if pixmap.isNull():
+                        continue
+                    bitmap = pixmap.toImage().convertToFormat(QtGui.QImage.Format.Format_RGBA8888)
+                    pixels = np.frombuffer(bitmap.bits(), dtype=np.uint8).reshape(bitmap.height(), bitmap.bytesPerLine())
+                    rgba = pixels[:, :bitmap.width()*4].reshape(bitmap.height(), bitmap.width(), 4)
+                    gray = np.rint(rgba[:, :, :3].astype(float) @ np.array([.299, .587, .114])).astype(np.uint8)
+                    if standard_icon in (QtWidgets.QStyle.StandardPixmap.SP_MessageBoxWarning,
+                                         QtWidgets.QStyle.StandardPixmap.SP_MessageBoxCritical,
+                                         QtWidgets.QStyle.StandardPixmap.SP_MessageBoxInformation,
+                                         QtWidgets.QStyle.StandardPixmap.SP_MessageBoxQuestion):
+                        # Keep the white glyph legible inside a dark ink symbol.
+                        gray = np.where(gray > 235, 248, np.rint(gray*.55)).astype(np.uint8)
+                    rgba[:, :, :3] = gray[:, :, None]
+                    result.addPixmap(QtGui.QPixmap.fromImage(bitmap), mode, state)
+        return result
+
+
 def configure_app(app):
     """Use Matplotlib's bundled font, including on headless Windows hosts."""
     import matplotlib
     font_directory = Path(matplotlib.get_data_path()) / "fonts" / "ttf"
-    for filename in ["DejaVuSans.ttf", "DejaVuSans-Bold.ttf", "DejaVuSans-Oblique.ttf"]:
+    for filename in ["DejaVuSans.ttf", "DejaVuSans-Bold.ttf", "DejaVuSans-Oblique.ttf",
+                     "DejaVuSerif.ttf", "DejaVuSerif-Bold.ttf", "DejaVuSerif-Italic.ttf"]:
         QtGui.QFontDatabase.addApplicationFont(str(font_directory / filename))
     for family in ["Segoe UI", "Arial", "sans-serif"]:
         QtGui.QFont.insertSubstitution(family, "DejaVu Sans")
-    app.setStyle("Fusion")
+    app.setAttribute(QtCore.Qt.ApplicationAttribute.AA_DontUseNativeDialogs, True)
+    app._ink_style = InkStyle("Fusion")
+    app.setStyle(app._ink_style)
+    palette = QtGui.QPalette()
+    roles = QtGui.QPalette.ColorRole
+    for role, color in {
+        roles.Window: UI_BACKGROUND, roles.WindowText: UI_INK,
+        roles.Base: "#ffffff", roles.AlternateBase: "#eeeeee", roles.Text: UI_INK,
+        roles.Button: UI_BUTTON, roles.ButtonText: "#ffffff", roles.BrightText: "#ffffff",
+        roles.ToolTipBase: UI_PANEL, roles.ToolTipText: UI_INK,
+        roles.Highlight: "#333333", roles.HighlightedText: "#ffffff",
+        roles.Link: "#252525", roles.LinkVisited: "#575757",
+        roles.Light: "#ffffff", roles.Midlight: "#dddddd", roles.Mid: "#aaaaaa",
+        roles.Dark: "#777777", roles.Shadow: "#252525",
+        roles.PlaceholderText: "#777777",
+    }.items():
+        palette.setColor(role, QtGui.QColor(color))
+    if hasattr(roles, "Accent"):
+        palette.setColor(roles.Accent, QtGui.QColor(UI_BUTTON))
+    for role in (roles.WindowText, roles.Text, roles.ButtonText):
+        palette.setColor(QtGui.QPalette.ColorGroup.Disabled, role, QtGui.QColor("#777777"))
+    app.setPalette(palette)
     app.setStyleSheet(STYLE)
     app.setFont(QtGui.QFont("DejaVu Sans", 10))
 
@@ -734,18 +822,18 @@ class MainWindow(QtWidgets.QMainWindow):
         bl.setContentsMargins(22, 10, 12, 10)
         text = QtWidgets.QVBoxLayout()
         text.setSpacing(3)
-        text.addWidget(label("COMPUTATIONAL OPTICS  /  PLENOPTIC SENSING", "eyebrow"))
+        text.addWidget(label("INK EDITION  /  COMPUTATIONAL OPTICS", "eyebrow"))
         text.addWidget(label("Plenoptic Studio CNN", "title"))
         text.addWidget(label("Camera-to-phase learning · calibrated physical inputs", "subtitle"))
         text.addWidget(label("Shape the beam. Observe the sensor. Recover the phase.", "muted"))
         bl.addLayout(text, 4)
-        asset = Path(__file__).parent / "assets" / "optics_bench.png"
+        asset = Path(__file__).parent / "assets" / "ink_bench.svg"
         if asset.exists():
             self.bench = ScaledImageLabel(asset)
         else:
             self.bench = label("")
             self.bench.setText("OBJECTIVE      →      SQUARE MLA      →      CAMERA\n\nShared-focus Keplerian sensor · ideal thin lenses")
-            self.bench.setStyleSheet("color:#50dfd0; font-size:13px;")
+            self.bench.setStyleSheet("color:#303030; font-size:13px;")
         self.bench.setAlignment(QtCore.Qt.AlignmentFlag.AlignCenter)
         bl.addWidget(self.bench, 6)
         layout.addWidget(banner)
@@ -966,7 +1054,7 @@ class MainWindow(QtWidgets.QMainWindow):
     def _update_checkpoint_status(self, parameters):
         if self.cnn_predictor is None:
             self.checkpoint_status.setText("CNN unavailable · load a trained checkpoint")
-            self.checkpoint_status.setStyleSheet("color:#f3b969; font-size:11px;")
+            self.checkpoint_status.setStyleSheet(UI_WARNING_STYLE)
             self.checkpoint_status.setToolTip(self.checkpoint_error or f"Default checkpoint not found: {self.checkpoint_path}")
         else:
             warnings = self.cnn_predictor.domain_warnings(parameters)
@@ -977,7 +1065,7 @@ class MainWindow(QtWidgets.QMainWindow):
             architecture = self.cnn_predictor.payload["config"]["architecture"]
             self.checkpoint_status.setText(f"{self.checkpoint_path.name} · {architecture} · CPU" +
                                            (f"\n⚠ {len(warnings)} training-domain warning(s)" if warnings else " · hardware within training bounds"))
-            self.checkpoint_status.setStyleSheet("color:#f3b969; font-size:11px;" if warnings else "color:#77ddbd; font-size:11px;")
+            self.checkpoint_status.setStyleSheet(UI_WARNING_STYLE if warnings else UI_READY_STYLE)
             self.checkpoint_status.setToolTip(str(self.checkpoint_path.resolve()) + "\n" + "\n".join(warnings or
                 ["Hardware is within the checkpoint bounds. Phase recovery is limited to its learned training distribution and the Noll2–21 + charge0–6 basis."]) +
                 "\nSynthetic scalar-optics training; experimental camera data requires independent validation.")
@@ -1235,10 +1323,10 @@ class MainWindow(QtWidgets.QMainWindow):
         self.export_button.setEnabled(True)
         if result.warnings:
             self.result_warning.setText("⚠  " + "  •  ".join(str(w) for w in result.warnings))
-            self.result_warning.setStyleSheet("color:#f3b969; font-size:11px;")
+            self.result_warning.setStyleSheet(UI_WARNING_STYLE)
         else:
             self.result_warning.setText("Intensity-only reconstruction with known Gaussian amplitude, charge classes 0–6, and low-order Zernike phase. Ground truth is used only for comparison.")
-            self.result_warning.setStyleSheet("color:#8fa4bf; font-size:11px;")
+            self.result_warning.setStyleSheet(UI_QUIET_STYLE)
         shape = result.image.shape
         fit_error = result.metadata.get("image_fit_error")
         fit_text = f"  ·  image fit {fit_error:.2e}" if isinstance(fit_error, (int, float)) else ""
@@ -1278,6 +1366,7 @@ class MainWindow(QtWidgets.QMainWindow):
         self.error_card.foot_label.setText("Radians across the illuminated pupil")
         self.export_button.setEnabled(False)
         self.result_warning.setText("Run the sensor or a validation sweep to inspect results here.")
+        self.result_warning.setStyleSheet(UI_QUIET_STYLE)
         self.plot_label.setText("Model: scalar paraxial optics · known Gaussian amplitude")
 
     def _cancel(self):
