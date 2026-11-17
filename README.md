@@ -54,9 +54,9 @@ flowchart LR
     R --> Q[Seven charge logits]
     Z --> W[Wavefront synthesis]
     Q --> W
-    classDef ink fill:#f8f8f8,stroke:#333333,color:#171717;
+    classDef ink fill:whitesmoke,stroke:dimgray,color:black;
     class I,P,H,M,C,F,R,Z,Q,W ink;
-    linkStyle default stroke:#777777;
+    linkStyle default stroke:gray;
 ```
 
 The residual network uses stages with **24, 48, 96 and 128 channels**, residual blocks, group normalization, SiLU activations, spatial pooling and dense hidden layers. A hardware MLP produces feature-wise scale/offset parameters (FiLM) and feeds the output head. Inputs are objective diameter/focal length, MLA pitch/focal length, beam diameter, pixel size, wavelength and spectral FWHM. Physical units are normalized internally; charge and requested phase P–V are excluded.
@@ -67,7 +67,7 @@ Hardware conditioning lets one network use multiple calibrated designs. It does 
 
 ## Architecture search and training
 
-Three candidates were trained for 30 epochs on **2,100 pilot training cases**. **700 independent validation cases** selected minimum mean circular phase RMSE. This is a bounded search, not a claim of a globally optimal architecture. Pilot test/OOD splits were not used.
+Three candidates were trained for 30 epochs on **2,100 pilot training cases**. Architecture selection minimized mean circular phase RMSE on **700 independent validation cases**. This is a bounded search, not a claim of a globally optimal architecture. Pilot test/OOD splits were not used.
 
 | Candidate | Parameters | Conv/linear FLOPs/image | Best validation circular RMSE | Epoch |
 |---|---:|---:|---:|---:|
@@ -75,9 +75,9 @@ Three candidates were trained for 30 epochs on **2,100 pilot training cases**. *
 | Compact | 689,211 | 96,505,600 | 0.3113 rad | 28 |
 | Residual (selected) | 1,354,699 | 208,303,232 | 0.2656 rad | 29 |
 
-After fixing the architecture, an independent dataset with seed **20261118** was generated: **100,000 training**, **10,000 validation**, **10,000 test**, **2,000 held-out in-range hardware** and **2,000 extrapolated-hardware** cases. Seen-design splits use 32 designs; each hardware-holdout group uses eight different designs. The default geometry supplies 25% of seen-design samples. Charges 0–6 are balanced; signed single, sparse and dense Zernike mixtures span 0–8 rad smooth P–V.
+After fixing the architecture, an independent dataset with seed **20261118** was generated: **100,000 training**, **10,000 validation**, **10,000 test**, **2,000 held-out nominal-range hardware** and **2,000 extrapolated-hardware** cases. Seen-design splits use 32 designs; each hardware-holdout group uses eight different designs. The default geometry supplies 25% of seen-design samples. Charges 0–6 are balanced; signed single, sparse and dense Zernike mixtures span 0–8 rad smooth P–V.
 
-Exact zero-distortion examples occur in training but are excluded from same-hardware validation/test to avoid duplicate pure-vortex images. Continuous labels, seeds and sample IDs are independent across splits. Hardware-holdout splits include 10% pure vortices, whereas the seen-design test excludes them; differences between these groups are not solely hardware effects. The hardware-conditioning ablation compares both networks on exactly the same held-out cases. The generator uses coherent forward physics accelerated by batched PyTorch matrix products/FFTs. CUDA float32 relative camera-image error versus the CPU float64 reference was **1.40e-7** in the recorded parity check. Generating and hashing all 124,000 cases took **28.31 s** on this machine. See [dataset definitions](docs/DATASET.md) and [experiment results](docs/cnn_validation/RESULTS.md).
+Exact zero-distortion examples occur in training but are excluded from same-hardware validation/test to avoid duplicate pure-vortex images. Continuous labels, seeds and sample IDs are independent across splits. Hardware-holdout splits sample pure-vortex/flat cases with a 10% probability; the recorded counts are 222/2,000 (11.1%) for nominal-range hardware and 209/2,000 (10.45%) for extrapolated hardware. The seen-design test excludes these cases, so differences between these groups are not solely hardware effects. The hardware-conditioning ablation compares both networks on exactly the same held-out cases. The generator uses coherent forward physics accelerated by batched PyTorch matrix products/FFTs. CUDA float32 relative camera-image error versus the CPU float64 reference was **1.40e-7** in the recorded parity check. Generating and hashing all 124,000 cases took **28.31 s** on this machine. See [dataset definitions](docs/DATASET.md) and [experiment results](docs/cnn_validation/RESULTS.md).
 
 ## Measured accuracy, latency and computational cost
 
@@ -85,12 +85,12 @@ Exact zero-distortion examples occur in training but are excluded from same-hard
 | Evaluation set | Images | Mean circular RMSE (rad) | 95th percentile (rad) | Exact charge accuracy |
 | --- | --- | --- | --- | --- |
 | Seen hardware / new phase | 10,000 | 0.0529 | 0.1602 | 100.00% |
-| Unseen hardware / in range | 2,000 | 0.2856 | 1.7683 | 90.45% |
+| Unseen hardware / nominal range | 2,000 | 0.2856 | 1.7683 | 90.45% |
 | Unseen hardware / extrapolation | 2,000 | 0.5041 | 1.7495 | 85.55% |
 
-Hardware generalization is limited: these are synthetic results, not a guarantee for arbitrary sensor settings or experimental data. The OOD splits include 10% pure-vortex/flat examples, while seen-hardware validation/test omit exact pure cases to avoid deterministic-image leakage. Thus seen-to-OOD changes also include a mixture-distribution change and do not isolate hardware alone.
+Hardware generalization is limited: these are synthetic results, not a guarantee for arbitrary sensor settings or experimental data. Here, **nominal range means the hardware-sampling bounds**, not necessarily within the extrema observed among the 32 sampled training designs. A test value inside those nominal bounds can therefore trigger the GUI's training-range warning. The held-out hardware (out-of-distribution, or OOD) splits also contain pure-vortex/flat examples sampled with a 10% probability, while seen-hardware validation/test omit exact pure cases to avoid deterministic-image leakage. Thus seen-to-OOD changes include a mixture-distribution change and do not isolate hardware alone.
 
-Unseen hardware / in range design 105: **23.6%** charge accuracy and **1.5249 rad** mean RMSE (250 cases). Unseen hardware / extrapolation design 205: **14.4%** charge accuracy and **1.6287 rad** mean RMSE (250 cases).
+Unseen hardware / nominal range design 105: **23.6%** charge accuracy and **1.5249 rad** mean RMSE (250 cases). Unseen hardware / extrapolation design 205: **14.4%** charge accuracy and **1.6287 rad** mean RMSE (250 cases).
 
 Selected residual CNN: 1,354,699 parameters; 208.303 million Conv/Linear FLOPs per image (2 FLOPs/MAC; preprocessing, normalization, activation and phase synthesis excluded). Measured latency, conventional-method comparisons, ablation, uncertainty and provenance are documented in [the reproducible results report](docs/cnn_validation/RESULTS.md).
 
@@ -116,12 +116,12 @@ CNN times include preprocessing and phase synthesis after warmup. Coherent model
 
 These are partial analytical operation counts with different omissions, not exact total FLOPs or hardware counters. The coherent fit is more accurate on this matched synthetic subset; the CNN gives lower inference latency. No experimental superiority is claimed.
 
-Results are mixed. Conditioning lowers mean phase RMSE for seen hardware / new phase; unseen hardware / extrapolation. It raises mean phase RMSE for unseen hardware / in range. This single run does not establish a universal gain from hardware conditioning. Only one training seed was tested per condition.
+Results are mixed. Conditioning lowers mean phase RMSE for new phases on seen hardware and for extrapolated hardware. It raises mean phase RMSE for unseen hardware within the nominal sampling bounds. This single run does not establish a universal gain from hardware conditioning. Only one training seed was tested per condition.
 <!-- MEASURED_RESULTS_END -->
 
-**Metrics:** charge accuracy is exact integer agreement. Circular error is `angle(exp(i*(prediction-truth-offset)))`, with one circular-mean global phase-offset alignment and zero offset when the mean phasor vanishes. No gain, tilt, sign or rotation is fitted away. Reported mean RMSE averages per-image pupil RMSEs in radians. The GUI's `100 max(0,1-RMSE/pi)` score is not correlation, confidence or classification accuracy. Smooth charge-zero GUI runs retain the upstream unwrapped, piston-aligned metric.
+**Metrics:** charge accuracy is exact integer agreement. Circular error is `angle(exp(i*(prediction-truth-offset)))`, with one circular-mean global phase-offset alignment and zero offset when the mean phasor vanishes. No gain, tilt, sign or rotation is fitted away. Reported mean RMSE averages per-image pupil RMSEs in radians. The GUI's `100 * max(0, 1 - RMSE / pi)` score is not correlation, confidence or classification accuracy. The GUI uses the upstream unwrapped, piston-aligned metric only when both the generated and reconstructed charges are zero; it uses circular scoring when either charge is nonzero.
 
-**FLOPs:** one multiplication plus addition counts as two real FLOPs. CNN counts are exact for executed convolution/linear MACs at batch 1, 2×128×128 input. Normalization, activations, FiLM elementwise operations, pooling, preprocessing and phase synthesis are excluded. Conventional counts estimate actual executed dominant operations and disclose omissions. Partial counts are not exact total-FLOP ratios. Counting code is in `cnn/model.py` and `cnn/benchmark.py`; the papers do not report FLOPs.
+**FLOPs:** one multiplication plus addition counts as two real FLOPs. CNN counts are exact for executed convolution/linear MACs at batch 1, 2×128×128 input. Normalization, activations, FiLM elementwise operations, pooling, preprocessing and phase synthesis are excluded. Conventional counts estimate actual executed dominant operations and disclose omissions. Partial counts are not exact total-FLOP ratios. Counting code is in [model.py](plenoptic_studio/cnn/model.py) and [benchmark.py](plenoptic_studio/cnn/benchmark.py); the papers do not report FLOPs.
 
 **Latency:** the matched benchmark measures warmed single-image reconstruction, excluding generation, loading, metrics, plots and I/O. CNN timing includes preprocessing, transfers, network and phase synthesis, with GPU synchronization. Geometric timing includes both global and branch-cut solves. Coherent fitting uses precomputed charge templates; calibration cost is reported separately. CPU/GPU rows are separate. The GUI also reports the narrower network-forward-only timing.
 
@@ -164,7 +164,7 @@ python -m plenoptic_studio.cnn.robustness --dataset datasets/full --checkpoint r
 python -m unittest discover -s plenoptic_studio/tests -v
 ```
 
-CPU generation/training works with `--device cpu`; omit `--preload` to stream memory-mapped arrays. Dataset `--train`, `--val`, `--test`, `--ood` flags override sizes. Generation refuses to overwrite nonempty destinations. For a new hardware family, change `TRAIN_BOUNDS`/the design sampler in `cnn/data.py`, regenerate disjoint splits, retrain and validate unseen hardware. Thirty-two training designs do not cover every combination in the eight-dimensional parameter ranges.
+CPU generation/training works with `--device cpu`; omit `--preload` to stream memory-mapped arrays. Dataset `--train`, `--val`, `--test`, `--ood` flags override sizes. Generation refuses to overwrite nonempty destinations. For a new hardware family, change `TRAIN_BOUNDS` and the design sampler in [data.py](plenoptic_studio/cnn/data.py), regenerate disjoint splits, retrain and validate unseen hardware. Thirty-two training designs do not cover every combination in the eight-dimensional parameter ranges.
 
 ## Verification
 
@@ -181,7 +181,7 @@ The checkpoint is 5,439,565 bytes. [Model metadata](plenoptic_studio/cnn/checkpo
 
 ## Scope and source
 
-Training uses noiseless scalar paraxial, ideal-lens, finite-window physics with aligned square microlenses and known Gaussian amplitude/calibration. It omits read noise, saturation, unknown amplitude/scintillation, lenslet misregistration and calibration drift. Poisson and pupil-refinement checks are limited stress tests, not measured-data validation. Softmax confidence is not an accuracy guarantee; calibration error is reported separately.
+Training uses noiseless scalar paraxial, ideal-lens, finite-window physics with aligned square microlenses and known Gaussian amplitude/calibration. It omits read noise, saturation, unknown amplitude/scintillation, lenslet misregistration and calibration drift. Poisson and pupil-refinement checks are limited stress tests, not measured-data validation. Softmax confidence is not an accuracy guarantee; expected calibration error (ECE) of charge-classification confidence is reported separately.
 
 ```text
 plenoptic_studio/
