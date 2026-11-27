@@ -6,8 +6,16 @@ build-backend = "setuptools.build_meta"
 name = "plenoptic-studio-cnn"
 version = "1.1.0"
 description = "Hardware-conditioned CNN wavefront reconstruction from plenoptic camera images"
+readme = "README.md"
+keywords = ["plenoptic sensor", "wavefront sensing", "convolutional neural network", "Zernike polynomials", "optical vortex"]
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2", "matplotlib>=3.8,<4", "PySide6>=6.6,<7", "torch>=2.7,<3"]
+
+[project.urls]
+Homepage = "https://wuumd2018.github.io/Plenoptic-Sensor-CNN/"
+Documentation = "https://github.com/WuUMD2018/Plenoptic-Sensor-CNN#readme"
+Repository = "https://github.com/WuUMD2018/Plenoptic-Sensor-CNN"
+Issues = "https://github.com/WuUMD2018/Plenoptic-Sensor-CNN/issues"
 
 [project.scripts]
 plenoptic-studio-cnn = "plenoptic_studio.gui:launch"

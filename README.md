@@ -1,8 +1,10 @@
 ![Plenoptic Studio CNN — Ink edition](docs/ink_header.svg)
 
-# Plenoptic Sensor CNN
+# Plenoptic Sensor CNN — Python Wavefront Reconstruction
 
-**Plenoptic Studio CNN** reconstructs a Gaussian beam's vortex charge and Zernike phase from a plenoptic camera image using a trained deep convolutional network. It retains the desktop laboratory, optical controls, phase composer, and six-charge/21-mode validation workflows from [Plenoptic Studio](https://github.com/WuUMD2018/Plenoptic-Sensor-in-Python).
+**Plenoptic Studio CNN** is an open-source Python application for plenoptic wavefront sensing and reconstruction with a trained convolutional neural network (CNN). Its desktop GUI reconstructs a Gaussian beam's vortex charge and Zernike phase from a plenoptic camera image and known optical calibration. It retains the optical controls, phase composer, and six-charge/21-mode validation workflows from [Plenoptic Studio](https://github.com/WuUMD2018/Plenoptic-Sensor-in-Python).
+
+[Project overview](https://wuumd2018.github.io/Plenoptic-Sensor-CNN/) · [Run the GUI](#run-the-gui) · [Measured results](#measured-accuracy-latency-and-computational-cost) · [Dataset](docs/DATASET.md) · [Reproduce training](#reproduce-the-experiment) · [Conventional simulator](https://github.com/WuUMD2018/Plenoptic-Sensor-in-Python)
 
 The CNN receives camera intensity and eight physical calibration values. Separate hardware layers condition the convolutional features. Generating charge, requested phase magnitude, coefficients, and true wavefront are **not inputs to inference**. An explicit coherent-optimization reference remains available; CNN mode never silently falls back to it.
 

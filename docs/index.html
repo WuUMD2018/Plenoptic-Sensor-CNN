@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plenoptic Sensor CNN | Python Wavefront Reconstruction</title>
+  <meta name="description" content="Open-source Python GUI for CNN wavefront reconstruction from plenoptic images: vortex charge, Zernike phase, a trained model and reproducible benchmarks.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#ededed">
+  <link rel="canonical" href="https://wuumd2018.github.io/Plenoptic-Sensor-CNN/">
+  <link rel="stylesheet" href="site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Plenoptic Studio CNN">
+  <meta property="og:title" content="Plenoptic Sensor CNN | Python Wavefront Reconstruction">
+  <meta property="og:description" content="Explore a Python desktop laboratory for plenoptic wavefront sensing with a trained CNN, vortex and Zernike controls, and measured validation results.">
+  <meta property="og:url" content="https://wuumd2018.github.io/Plenoptic-Sensor-CNN/">
+  <meta property="og:image" content="https://wuumd2018.github.io/Plenoptic-Sensor-CNN/ink_validation/gui_ink.png">
+  <meta property="og:image:width" content="1480">
+  <meta property="og:image:height" content="1040">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Plenoptic Studio CNN desktop GUI with grayscale optical controls and colored plenoptic image, input phase and reconstructed phase plots.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Plenoptic Sensor CNN | Python Wavefront Reconstruction">
+  <meta name="twitter:description" content="Open-source plenoptic wavefront sensing: trained CNN, Python GUI, vortex and Zernike phase controls, and reproducible benchmarks.">
+  <meta name="twitter:image" content="https://wuumd2018.github.io/Plenoptic-Sensor-CNN/ink_validation/gui_ink.png">
+  <meta name="twitter:image:alt" content="Plenoptic Studio CNN GUI displaying optical controls, a plenoptic camera image and wavefront reconstruction plots.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareSourceCode",
+    "@id": "https://wuumd2018.github.io/Plenoptic-Sensor-CNN/#source-code",
+    "name": "Plenoptic Studio CNN",
+    "alternateName": "Plenoptic Sensor CNN",
+    "description": "Open-source Python desktop software for CNN reconstruction of centered vortex charge and Zernike phase from simulated plenoptic camera intensity and known optical calibration.",
+    "url": "https://wuumd2018.github.io/Plenoptic-Sensor-CNN/",
+    "codeRepository": "https://github.com/WuUMD2018/Plenoptic-Sensor-CNN",
+    "programmingLanguage": "Python",
+    "runtimePlatform": "Python 3.10 or later; NumPy, SciPy, Matplotlib, PySide6 and PyTorch",
+    "version": "1.1.0",
+    "license": [
+      "https://github.com/WuUMD2018/Plenoptic-Sensor-CNN/blob/main/LICENSE",
+      "https://github.com/WuUMD2018/Plenoptic-Sensor-CNN/blob/main/LICENSE-UPSTREAM-MIT"
+    ],
+    "usageInfo": "https://github.com/WuUMD2018/Plenoptic-Sensor-CNN/blob/main/NOTICE",
+    "isBasedOn": "https://github.com/WuUMD2018/Plenoptic-Sensor-in-Python",
+    "citation": [
+      "https://doi.org/10.1364/JOSAA.32.000964",
+      "https://doi.org/10.1364/OL.41.003169"
+    ],
+    "image": "https://wuumd2018.github.io/Plenoptic-Sensor-CNN/ink_validation/gui_ink.png"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="./">Plenoptic Studio <span>CNN</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#workflow">How it works</a>
+      <a href="#results">Results</a>
+      <a href="#start">Get started</a>
+      <a href="https://github.com/WuUMD2018/Plenoptic-Sensor-CNN">GitHub</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Computational optics · Python · Ink edition</p>
+        <h1 id="page-title">Plenoptic Sensor CNN</h1>
+        <p class="lead">Wavefront reconstruction from a plenoptic camera image.</p>
+        <p>Compose a Gaussian beam, add Zernike aberrations and vortex phase, and inspect the wavefront inferred by a trained convolutional neural network. Optical calibration conditions the model alongside camera intensity.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/WuUMD2018/Plenoptic-Sensor-CNN">Get the Python code</a>
+          <a class="text-action" href="#results">Explore measured results</a>
+        </div>
+        <p class="fine-print">Trained checkpoint included. CPU inference by default. Synthetic validation with documented hardware limits.</p>
+      </div>
+      <figure class="hero-figure">
+        <a href="ink_validation/gui_ink.png" aria-label="Open the full-size Plenoptic Studio CNN screenshot">
+          <img src="ink_validation/gui_ink.png" width="1480" height="1040" fetchpriority="high" alt="Plenoptic Studio CNN showing grayscale optical controls and colored plots of the camera image, input wavefront, reconstruction and residual.">
+        </a>
+        <figcaption>The desktop laboratory: neutral controls, unchanged scientific color scales.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section wrap" id="workflow" aria-labelledby="workflow-title">
+      <div class="section-intro">
+        <p class="eyebrow">From camera intensity to phase</p>
+        <h2 id="workflow-title">A calibrated, learned inverse</h2>
+        <p>The model predicts 20 non-piston Zernike coefficients and a centered integer vortex charge from 0 to 6. Ground-truth charge, phase magnitude and generating coefficients are excluded from inference.</p>
+      </div>
+      <ol class="workflow">
+        <li><h3>Compose the beam</h3><p>Set the objective, microlens array, pixel size and spectrum. Combine signed Zernike modes with a Gaussian beam and optional vortex phase.</p></li>
+        <li><h3>Simulate the sensor</h3><p>A coherent scalar optical model produces the plenoptic camera intensity. Two image channels and eight physical calibration values enter the CNN.</p></li>
+        <li><h3>Inspect the reconstruction</h3><p>Compare phase maps, charge, error and camera fit. Run six-charge or 21-mode sweeps and export figures, settings and numerical results.</p></li>
+      </ol>
+      <p class="section-link"><a href="https://github.com/WuUMD2018/Plenoptic-Sensor-CNN#architecture-and-hardware-conditioning">Read the network architecture and inference assumptions</a></p>
+    </section>
+
+    <section class="section results-section" id="results" aria-labelledby="results-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <p class="eyebrow">Measured, reproducible evidence</p>
+          <h2 id="results-title">Accuracy depends on the hardware</h2>
+          <p>The released checkpoint was evaluated on new synthetic phase samples and held-out sensor designs. These are full held-out results, distinct from the smaller matched latency comparison.</p>
+        </div>
+        <div class="table-scroll" role="region" aria-label="Held-out CNN accuracy results" tabindex="0">
+          <table>
+            <caption>Released model · mean circular phase RMSE and exact integer-charge agreement</caption>
+            <thead><tr><th scope="col">Evaluation set</th><th scope="col">Images</th><th scope="col">Mean RMSE</th><th scope="col">Charge accuracy</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Seen hardware, new phase</th><td>10,000</td><td>0.0529 rad</td><td>100.00%</td></tr>
+              <tr><th scope="row">Unseen hardware, nominal range</th><td>2,000</td><td>0.2856 rad</td><td>90.45%</td></tr>
+              <tr><th scope="row">Unseen hardware, extrapolation</th><td>2,000</td><td>0.5041 rad</td><td>85.55%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note">
+          <h3>Read the limits alongside the scores</h3>
+          <p>Nominal range refers to hardware-sampling bounds, not necessarily the extrema of the sampled training designs. The hardware-holdout splits also contain pure-vortex/flat cases; the seen-hardware test omits exact pure cases. These group differences do not isolate hardware alone.</p>
+          <p>Some unseen designs fail strongly, and high confidence can accompany a wrong charge. The phase basis assumes known Gaussian amplitude and a single centered vortex. These synthetic results do not establish experimental accuracy or superiority over published plenoptic methods.</p>
+        </div>
+        <p class="section-link"><a href="https://github.com/WuUMD2018/Plenoptic-Sensor-CNN/blob/main/docs/cnn_validation/RESULTS.md">Full results: latency, FLOPs, conventional baselines, ablation and failure cases</a></p>
+      </div>
+    </section>
+
+    <section class="section wrap start-section" id="start" aria-labelledby="start-title">
+      <div>
+        <p class="eyebrow">Run the desktop GUI</p>
+        <h2 id="start-title">Start with the included model</h2>
+        <p>Install Python 3.10 or later, then clone the repository. The checkpoint is included; no dataset download or training is required to use it.</p>
+        <pre><code>git clone https://github.com/WuUMD2018/Plenoptic-Sensor-CNN.git
+cd Plenoptic-Sensor-CNN</code></pre>
+        <p><strong>Windows:</strong> double-click <code>run_windows.bat</code>. <strong>macOS/Linux:</strong> run <code>sh run_mac_linux.sh</code>. The launcher creates a virtual environment and installs dependencies on first use.</p>
+        <p class="fine-print">The recorded GUI verification used Windows and Python 3.13.2. Linux and macOS were not executed in that verification. First setup needs internet access for dependencies.</p>
+        <a class="button" href="https://github.com/WuUMD2018/Plenoptic-Sensor-CNN#run-the-gui">Installation and usage guide</a>
+      </div>
+      <figure>
+        <a href="ink_validation/gui_vortex.png" aria-label="Open the full-size six-charge validation screenshot">
+          <img src="ink_validation/gui_vortex.png" width="1480" height="1040" loading="lazy" decoding="async" alt="Six-charge vortex validation table in the CNN GUI, with recovered charges, phase errors and the selected case's scientific plots.">
+        </a>
+        <figcaption>Pure-vortex validation across charges 1–6. A GUI consistency check is separate from generalization testing.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section wrap resources-section" aria-labelledby="resources-title">
+      <div>
+        <p class="eyebrow">Source, methods and evidence</p>
+        <h2 id="resources-title">Continue the experiment</h2>
+        <ul class="resource-list">
+          <li><a href="https://github.com/WuUMD2018/Plenoptic-Sensor-CNN/blob/main/docs/DATASET.md">Dataset design and sampling definitions</a></li>
+          <li><a href="https://github.com/WuUMD2018/Plenoptic-Sensor-CNN#reproduce-the-experiment">Reproduce architecture search, training and benchmarks</a></li>
+          <li><a href="https://github.com/WuUMD2018/Plenoptic-Sensor-CNN/blob/main/docs/INK_STYLE.md">GUI screenshots and Ink edition regression checks</a></li>
+          <li><a href="https://wuumd2018.github.io/Plenoptic-Sensor-in-Python/">Plenoptic Sensor in Python: the conventional simulator</a></li>
+        </ul>
+      </div>
+      <div class="references">
+        <h3>Research context</h3>
+        <p>The project compares a paper-inspired geometric reconstruction and a separate coherent nonlinear fit. Neither local baseline is an exact reproduction of the published experiment.</p>
+        <ul>
+          <li><a href="https://doi.org/10.1364/JOSAA.32.000964">Wu, Ko &amp; Davis: plenoptic wavefront sensing, JOSA A (2015)</a></li>
+          <li><a href="https://doi.org/10.1364/OL.41.003169">Wu, Ko &amp; Davis: vortex-wavefront sensing, Optics Letters (2016)</a></li>
+          <li><a href="https://github.com/WuUMD2018/Plenoptic-Sensor-CNN#comparison-with-wus-papers">Comparison scope and reported paper measurements</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <p><a href="https://github.com/WuUMD2018/Plenoptic-Sensor-CNN">Plenoptic Studio CNN</a> · Ink edition 1.1.0</p>
+    <p>New contributions retain <a href="https://github.com/WuUMD2018/Plenoptic-Sensor-CNN/blob/main/LICENSE">CC0</a>; inherited simulator and GUI components retain <a href="https://github.com/WuUMD2018/Plenoptic-Sensor-CNN/blob/main/LICENSE-UPSTREAM-MIT">MIT</a>. See the <a href="https://github.com/WuUMD2018/Plenoptic-Sensor-CNN/blob/main/NOTICE">license notice</a>.</p>
+    <p><a href="sitemap.xml">Sitemap</a> · <a href="https://github.com/WuUMD2018/Plenoptic-Sensor-CNN/issues">Report an issue</a></p>
+  </footer>
+</body>
+</html>
